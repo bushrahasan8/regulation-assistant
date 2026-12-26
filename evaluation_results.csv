@@ -1,0 +1,1062 @@
+﻿id,question,answerable,turkish_query,expected_answer_points,expected_sources,retrieved_sources,generated_answer,auto_citation_match,auto_refusal_signal,answer_accuracy,citation_accuracy,refusal_accuracy,reviewer_notes
+Q03,Who determines the foreign-language requirements for Turkish-medium and English-medium master's programmes at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde Türkçe ve İngilizce yürütülen yüksek lisans programları için yabancı dil koşullarını kim belirler?,"[""For Turkish-medium programmes, the Institute Board decides whether a language requirement applies and the Senate approves it."", ""For English-medium programmes, the language score is determined by Institute Board decision and Senate approval.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 5"", ""pages"": ""2""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.3901}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3482}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.3253}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2035}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1431}]","Answer:
+
+At Istanbul Atlas University, the foreign-language requirements for master's programmes are decided by the **Institute Board (Enstitü Kurulu)** and the **Senate (Senato)** together. The regulation does not give this power to the Senate alone or to the Institute Board alone. The Institute Board makes a decision and the Senate approves it. The rule differs slightly by language of instruction.
+
+1. **Fully Turkish-medium master's programmes:** The principles for the foreign-language requirement and score, which is set because of the programme's characteristics, are determined by an **Institute Board decision with Senate approval** (Madde 5, paragraph 2).
+
+2. **English-medium master's programmes:** The language score required is determined by an **Institute Board decision with Senate approval** (Madde 5, paragraph 3).
+
+**Differences in scope.** The two paragraphs are worded differently:
+- For Turkish-medium programmes, the text refers to the ""foreign language requirement and score"" (*yabancı dil şartı ve puanı*) and its ""principles"" (*esaslar*).
+- For English-medium programmes, the text refers only to the ""language score"" (*dil puanı*) required.
+
+The retrieved text does not say whether this wording difference has any practical effect. It also does not give the actual required scores or which exams are accepted.
+
+**Scope of this answer.** This is a rule of the Istanbul Atlas University regulation. It should not be treated as a rule that applies automatically to all Turkish universities. The retrieved national regulation article (7.5.21510.pdf, Madde 1) only states the regulation's general scope, so it does not answer who sets language requirements. I therefore did not use it for this point.
+
+**Other Senate powers.** Madde 5 also gives the Senate authority over related admission matters, such as the ALES score and entry-score weights. These are separate from the foreign-language requirement, which requires the Institute Board decision plus Senate approval.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, paragraphs (2) and (3), page 2.",True,,Correct,Correct,,Correctly identifies the Institute Board decision and Senate approval under Atlas Article 5(2)-(3).
+Q04,What are the minimum course and credit requirements of the thesis master's programme at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'ndeki tezli yüksek lisans programının asgari ders ve kredi gereksinimleri nelerdir?,"[""At least seven courses and 21 credits, plus a non-credit seminar and thesis."", ""At least 120 ECTS in total, with at least 60 ECTS per academic year.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 6"", ""pages"": ""2""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4021}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2734}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.242}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.1816}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.1749}]","Answer:
+
+The retrieved articles do not state the minimum course and credit requirements of the thesis master's (tezli yüksek lisans) programme at Istanbul Atlas University, so I cannot give those figures.
+
+What the retrieved articles do establish:
+
+- Istanbul Atlas University runs its master's programmes in two forms, with thesis (tezli) and without thesis (tezsiz) (Article 4(1)).
+- Article 3 defines terms such as AKTS (the European Credit Transfer System), Enstitü and Senato. It sets no course or credit requirements. It only shows that the regulation uses the AKTS credit system as a term.
+- Article 1 sets the regulation's scope: master's and doctoral programmes at the Istanbul Atlas University Graduate Education Institute.
+- Article 4(2) concerns moving from a non-thesis to a thesis master's programme. The student must meet the application conditions for the thesis programme. Transfer is possible within a quota set by the Institute Board (Enstitü Yönetim Kurulu) on the proposal of the Institute Council (Enstitü Kurulu). Courses taken in the non-thesis programme may be counted in place of thesis-programme courses by Institute Board decision. This does not state the thesis programme's minimum requirements.
+- The national regulation (7.5.21510.pdf), Article 14(3), also refers to ""minimum conditions"" set by the higher education institution for the thesis master's programme. It does not give the numbers either. This is a national provision and cannot be treated as the Istanbul Atlas University requirement.
+- Article 42 only repeals the previous Istanbul Atlas University regulation and does not affect this question.
+
+Missing information: The articles that would normally set the thesis master's programme's minimum number of courses, total credits or AKTS, and thesis requirements were not retrieved. These are probably in the ""Yüksek Lisans Programları"" section of the Istanbul Atlas University regulation, which starts after Article 3. I cannot confirm their content without the retrieved text. To answer, I would need those articles, for example the one on the thesis master's programme's duration, course load and credits.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 4, pages 1-2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 14, page 4.",False,,Incorrect,Incorrect,,Retrieval failed to find the thesis master's course and credit requirements. The system abstained despite the information being available in the regulation.
+Q05,"How long does the thesis master's programme normally take, and what is its maximum completion period at Istanbul Atlas University?",True,Tezli yüksek lisans programı normalde ne kadar sürer ve İstanbul Atlas Üniversitesi'nde azami tamamlanma süresi nedir?,"[""The normal duration is four semesters."", ""The programme must be completed within a maximum of six semesters, excluding scientific preparation.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 7"", ""pages"": ""2–3""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4095}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-3"", ""score"": 0.3914}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-2"", ""score"": 0.3773}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2805}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2482}]","Answer:
+
+At Istanbul Atlas University, the thesis master's programme (tezli yüksek lisans) normally lasts **four semesters (dört yarıyıl)**, and the maximum completion period is **six semesters (altı yarıyıl)**.
+
+Details from Article 7 of the Istanbul Atlas University postgraduate regulation:
+
+- **How the period is counted:** The period starts from the semester in which the courses of the registered programme are offered. It is counted whether or not the student registers each semester. Time spent in scientific preparation (bilimsel hazırlık) is not counted.
+- **Preparation programmes:** Time spent in scientific preparation and foreign language preparation programmes is not included in the postgraduate programme periods set by the regulation.
+- **Failure to complete:** A student's relationship with the University is terminated in either of these cases:
+  - After four semesters, the student has not successfully completed the credit courses and the seminar course in the curriculum, or has not met the success conditions or criteria set by the University.
+  - Within the maximum periods, the student fails the thesis work or does not attend the thesis defence.
+- **Early graduation:** Students may graduate before four semesters if they have completed all the requirements for graduation.
+
+**Relationship to the national regulation:** The national postgraduate regulation (7.5.21510.pdf), Article 7, contains the same four-semester normal period and six-semester maximum. It differs in the early graduation paragraph, which says that rules on graduating before the normal period are set by a regulation adopted by the Senate. This answer applies to Istanbul Atlas University under its own regulation. I have not drawn on the national regulation for the university-specific rule.
+
+**Limits of the retrieved text:** The text of Article 7 does not say what happens in the fifth and sixth semesters in terms of fees or registration requirements. The retrieved articles do not address those points.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 7, pages 2-3.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 7, page 2 (for comparison only).",True,,Correct,Correct,,Correctly states four normal semesters and six maximum semesters under Atlas Article 7.
+Q06,By when must a thesis supervisor be proposed for a thesis master's student at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans öğrencisi için tez danışmanı en geç ne zamana kadar önerilmelidir?,"[""The department proposes a supervisor no later than the end of the first semester."", ""The Institute Executive Board approves the appointment.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 8"", ""pages"": ""3""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3602}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2478}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2174}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 8"", ""pages"": ""2-3"", ""score"": 0.2155}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 19"", ""pages"": ""6-7"", ""score"": 0.2001}]","**Answer:**
+
+**Istanbul Atlas University regulation (the university-specific rule):**
+- Article 19(1) says the department head's office (*Anabilim dalı başkanlığı*) proposes to the Institute a thesis supervisor from the University's staff for each student. It also proposes the thesis topic and title, which the student and supervisor determine together.
+- The supervisor and the thesis proposal become final by decision of the Institute Executive Board (*Enstitü Yönetim Kurulu*).
+- The same paragraph says: ""Tez danışmanı en geç ikinci yarıyılın sonuna kadar atanır"", meaning the supervisor is **appointed no later than the end of the second semester**.
+- Article 19(5) covers a missed deadline. If the supervisor proposal is not approved, or is not made on time, the Institute Executive Board may appoint a supervisor directly.
+
+**Point needing confirmation:**
+- The Atlas text sets its deadline as the time of *appointment* (second semester), not as a separate deadline for the *proposal*. The retrieved text gives no earlier date by which the proposal itself must be submitted.
+- The retrieved text of Article 19 does not show whether it applies only to thesis master's students. It also mentions doctoral programs, and the heading of the section it belongs to was not retrieved. It speaks generally of ""tez danışmanı"", so it seems to cover thesis programs, but the official text should be checked to confirm this for thesis master's students.
+
+**Difference from the national regulation:**
+- The national postgraduate regulation (`7.5.21510.pdf`), Article 8(1), says that in thesis master's programs the department head's office proposes a supervisor to the institute **by the end of the first semester at the latest**. The thesis topic is proposed by the end of the second semester at the latest.
+- This differs from Atlas Article 19, which refers to appointment by the end of the second semester. I have not combined the two rules, and the retrieved articles do not say how they relate or which prevails. Please confirm with the official provisions or the Institute.
+
+**Summary:** Under the Istanbul Atlas University regulation as retrieved, the supervisor must be appointed by the end of the second semester. The national regulation separately refers to a proposal by the end of the first semester.
+
+**Sources:**
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 19, page 6-7.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 8, page 2-3.",False,,Partial,Correct,,"Correctly identifies the second-semester appointment deadline, but does not establish a separate proposal deadline. Correctly distinguishes the national rule."
+Q07,By when must a thesis master's student submit their thesis topic to the institute at Istanbul Atlas University?,True,"İstanbul Atlas Üniversitesi'nde tezli yüksek lisans öğrencisi, tez konusunu enstitüye en geç ne zamana kadar teslim etmelidir?","[""The student submits the thesis topic, determined with the supervisor, no later than the end of the second semester."", ""The proposal is finalised by the Institute Executive Board.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 9"", ""pages"": ""3""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3744}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2525}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2216}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 9"", ""pages"": ""3-3"", ""score"": 0.2162}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 11"", ""pages"": ""4-4"", ""score"": 0.1665}]","Answer:
+
+At Istanbul Atlas University, a thesis master's student must notify the Institute of the thesis topic, which is determined together with their advisor, **no later than the end of the second semester** (""en geç ikinci yarıyılın sonuna kadar"").
+
+Related conditions in the same article:
+- The thesis proposal is reported to the Institute by the head of the department (anabilim dalı başkanlığı). It becomes final with a decision of the Institute Executive Board (Enstitü Yönetim Kurulu).
+- A student who does not submit the thesis proposal within this period may apply and give an excuse (mazeret). In that case, the Institute Executive Board discusses and evaluates the student's situation. The retrieved text does not state what outcome the Board must reach or what criteria it applies.
+
+Scope note: This is a rule of the Istanbul Atlas University postgraduate regulation. It should not be assumed to apply automatically to other Turkish universities. The retrieved articles do not include the national postgraduate regulation, so I cannot compare it with this rule.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 9, page 3.",True,,Correct,Correct,,Correctly identifies the end of the second semester under Atlas Article 9.
+Q08,How is a thesis master's thesis examined at Istanbul Atlas University?,True,No text response was returned.,"[""The student writes the thesis according to Institute Board formatting rules and defends it orally before a jury."", ""The thesis is subject to a plagiarism software report before the defence process.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 10"", ""pages"": ""3–4""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 36"", ""pages"": ""95-95"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 20"", ""pages"": ""86-86"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 21"", ""pages"": ""86-86"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 22"", ""pages"": ""86-86"", ""score"": 0.0}]","Answer:
+
+The retrieved articles do not establish how a thesis master's degree thesis is examined at Istanbul Atlas University, so I cannot answer the question from them.
+
+What the retrieved articles contain:
+
+- **Istanbul Atlas University postgraduate regulation, Madde 44:** This is only an enforcement provision. It says the Rector of Istanbul Atlas University carries out the regulation. It also lists the Official Gazette details (the original publication on 4/9/2023, No. 32299, and the amending regulations of 13/10/2024, No. 32691, and 16/10/2025, No. 33049). It says nothing about thesis examination.
+- **Law No. 2547, Ek Madde 36, Ek Madde 20, Ek Madde 21 and Ek Madde 22:** These concern the Higher Education Programs Advisory Board, the naming of Bilkent University, and repealed provisions. None of them concerns thesis defense or examination. Law No. 2547 is also national legislation, not a university-specific rule.
+
+What is missing:
+
+To answer, I would need the articles of the Istanbul Atlas University postgraduate regulation on the master's thesis (for example, those on thesis submission, formation of the thesis examination jury, the defense exam, the evaluation and voting of the jury, the result and its announcement, corrections, re-examination, and any deadlines). I would also need any relevant articles of the national postgraduate education regulation (`7.5.21510.pdf`), if the national rules are to be compared.
+
+I have not filled this gap with general knowledge, because that could misstate the university's rules. Please run the search again for the thesis examination and jury articles, or provide the relevant articles, and I can then give an answer with exact article and page citations.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 44, page 15 (enforcement provision only; does not address thesis examination).
+- 1.5.2547.pdf, Ek Madde 36, page 95; Ek Madde 20, page 86; Ek Madde 21, page 86; Ek Madde 22, page 86 (not relevant to thesis examination).",False,,Incorrect,Incorrect,,Retrieval returned irrelevant articles instead of the thesis examination provisions. The system failed to answer.
+Q09,"What must a successful thesis master's student submit to receive the diploma at Istanbul Atlas University, and when?",True,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans öğrencisi başarılı olduktan sonra diplomasını alabilmek için neleri teslim etmek zorundadır ve bunları ne zaman teslim etmelidir?,"[""At least three bound copies and a CD containing the thesis must be submitted."", ""They must be submitted within one month of the thesis examination; the Institute Executive Board may extend the period by up to one additional month.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 11"", ""pages"": ""4""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3014}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.209}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.185}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 11"", ""pages"": ""4-4"", ""score"": 0.1677}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 10"", ""pages"": ""3-4"", ""score"": 0.1654}]","Answer:
+
+Under the Istanbul Atlas University postgraduate regulation, a thesis master's student who passes the thesis exam and meets the other graduation requirements receives the thesis master's diploma if they do the following:
+
+**What must be submitted**
+- At least three bound copies of the master's thesis.
+- One CD containing the thesis.
+- The thesis must also be found acceptable in terms of format (şekil yönünden uygun).
+
+**When**
+- Submission is due within one month from the date the student took the thesis exam.
+- On request, the Institute Board of Directors (Enstitü Yönetim Kurulu) may extend this period by up to one more month.
+
+**If the conditions are not met**
+- The student cannot receive the diploma until the conditions are fulfilled.
+- The student cannot benefit from student rights.
+- If the maximum study period expires, the student's relationship with the University is terminated.
+
+**Related details**
+- The graduation date is the date on which the copy signed by the thesis examination jury is delivered.
+- Within three months of the thesis being submitted, the Institute sends one copy of the thesis to YÖK in electronic form. This step is carried out by the Institute, not the student.
+
+**Limits of the retrieved text**
+- The article refers to ""other conditions required for graduation"" but does not list them. The retrieved text does not say what they are, so I cannot specify them.
+- The text mentions a copy ""signed by the thesis examination jury"" in connection with the graduation date. It does not say whether this is one of the three bound copies or a separate item. The official provision would need to be checked to confirm this.
+
+**National regulation comparison**
+The national postgraduate regulation (7.5.21510.pdf, Article 10) has very similar wording. It requires at least three bound copies within one month of the thesis exam, with the same possible one-month extension. The main differences in the retrieved text are:
+- The national text does not mention a CD.
+- It says the other graduation conditions are those ""determined by the senate.""
+
+The CD requirement therefore appears only in the Istanbul Atlas University regulation among the retrieved texts, and it should not be assumed to apply to all Turkish universities.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 11, page 4.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 10, pages 3-4.",True,,Correct,Correct,,"Correctly identifies three bound copies, a CD, the one-month deadline and possible one-month extension under Atlas Article 11."
+Q10,"What are the minimum course, credit and ECTS requirements for the non-thesis master's programme at Istanbul Atlas University?",True,"İstanbul Atlas Üniversitesi'ndeki tezsiz yüksek lisans programı için asgari ders, kredi ve AKTS koşulları nelerdir?","[""At least ten courses."", ""At least 30 credits and 60 ECTS."", ""The programme also includes a term project course.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 12"", ""pages"": ""4""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.3762}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3651}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2387}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.2311}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2112}]","Answer:
+
+The retrieved articles do not state the minimum course, credit or ECTS requirements for the non-thesis master's programme at Istanbul Atlas University, so I cannot give those numbers.
+
+**What the retrieved articles do say about the Istanbul Atlas University non-thesis master's programme:**
+- Admission: if an ALES score is required for admission to non-thesis master's programmes, the minimum score is set by the University Senate. The text says ""ALES puanı istenildiği takdirde taban puan Senato tarafından belirlenir"", so an ALES requirement is optional and the threshold depends on the Senate (Istanbul Atlas University regulation, Article 5(5)).
+- Definitions: ""AKTS"" means the European Credit Transfer System, but the article gives no ECTS thresholds (Article 3(1)(a)).
+
+**What is missing:**
+- The article of the Istanbul Atlas University regulation that sets the number of courses, the total credits and the total ECTS for the non-thesis master's programme was not retrieved. The retrieved text only shows the heading ""Tezli yüksek lisans programı"" at the end of Article 5, and nothing on the non-thesis programme's course load.
+- Whether the programme requires a term project, and how many credits or ECTS it carries, is also not stated in the Istanbul Atlas University text retrieved.
+
+**National regulation (for context only):**
+The national postgraduate regulation (7.5.21510.pdf) says a student who successfully completes the credit courses and the term project receives a non-thesis master's diploma (Article 14(1)). This is a national rule and does not give minimum course, credit or ECTS numbers. I cannot treat it as the Istanbul Atlas University requirement, and I cannot assume the university's rules match it.
+
+To answer fully, the article of the Istanbul Atlas University regulation on the non-thesis master's programme (its course, credit, ECTS and term project requirements) would need to be retrieved, or the official regulation or the Senate's decisions checked directly.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 14, page 4.",False,,Incorrect,Incorrect,,"Retrieval failed to find the non-thesis master's course, credit and ECTS requirements. The system abstained."
+Q11,What is the completion period for the non-thesis master's programme at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde tezsiz yüksek lisans programının tamamlanma süresi nedir?,"[""The minimum duration is two semesters and the maximum is three semesters, excluding scientific preparation."", ""A student who fails or cannot complete the programme within that period is dismissed from the University.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 13"", ""pages"": ""4""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4652}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-2"", ""score"": 0.3931}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-3"", ""score"": 0.384}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.3201}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2809}]","Answer:
+
+The retrieved articles do not state a completion period for the non-thesis master's programme (tezsiz yüksek lisans) at Istanbul Atlas University, so the available documents do not establish the answer.
+
+- The retrieved Madde 7 of the Istanbul Atlas University regulation covers only the thesis master's programme (*tezli yüksek lisans*). It sets a duration of four semesters, excluding time spent in scientific preparation, and a maximum of six semesters. Students who cannot complete their credit courses and the seminar course within four semesters, or who meet none of the success criteria within that time, may be disconnected from the University. The same applies to students who fail the thesis or do not take the thesis defence within the maximum periods. This rule must not be applied to the non-thesis programme.
+- The national postgraduate regulation (7.5.21510.pdf) has a similar Madde 7. It also concerns only the thesis master's programme and is a national rule, not an Istanbul Atlas University rule.
+- The retrieved Madde 3 (definitions), Madde 1 (purpose and scope) and Madde 42 (repeal of the earlier regulation) say nothing about the duration of non-thesis programmes.
+
+What is missing is the article of the Istanbul Atlas University regulation that governs the non-thesis master's programme, probably in the section on master's programmes, together with its stated duration and maximum period. Please retrieve that article, or confirm it in the official regulation text, before relying on any figure.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 7, pages 2-3. This is the thesis master's duration only.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 7, page 2. This is the thesis master's duration only.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1. This covers scope.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1. This covers definitions.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15. This covers repeal of the earlier regulation.",False,,Incorrect,Incorrect,,"The answer discusses thesis-based master's duration, not non-thesis programme duration."
+Q12,"Who provides academic supervision in the non-thesis master's programme at Istanbul Atlas University, and by when?",True,İstanbul Atlas Üniversitesi'ndeki tezsiz yüksek lisans programında akademik danışmanlığı kim yapar ve ne zamana kadar?,"[""A faculty member or a doctoral-degree lecturer meeting Senate criteria is assigned."", ""The assignment is made no later than the end of the first semester.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 14"", ""pages"": ""4""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3866}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2635}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2332}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.219}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.1637}]","Answer:
+
+The retrieved articles do not establish who provides academic supervision in the non-thesis master's programme at Istanbul Atlas University, or by what deadline.
+
+What the retrieved articles do say:
+
+- Istanbul Atlas University runs its master's programmes in two forms, with thesis and without thesis (Article 4(1)).
+- Students in a non-thesis programme may move to the thesis programme of the same programme if it is open. They must meet the conditions for applying to the thesis programme, and the transfer is made within a quota set on the proposal of the Institute Board (Enstitü Kurulu) and the decision of the Institute Executive Board (Enstitü Yönetim Kurulu). The courses taken in the non-thesis programme may be counted in place of thesis-programme courses by decision of the Institute Executive Board (Article 4(2)).
+- The national postgraduate regulation (7.5.21510.pdf) says that a student who successfully completes the credited courses and the term project receives a non-thesis master's diploma (Article 14(1)). This is a national rule and is not specific to Istanbul Atlas University.
+
+None of these provisions names an academic advisor or supervisor for non-thesis students, says who appoints one, or sets a deadline for the appointment. Article 3 only contains definitions, and Articles 1 and 42 deal with scope and repeal. The articles on advisor appointment and on the term project in the Istanbul Atlas University regulation were not retrieved, so I cannot say what they provide. To answer this question, the relevant provisions on advisor assignment and the term project for non-thesis master's students in the Istanbul Atlas University regulation would need to be retrieved and checked. I will not guess at the supervisor or the deadline.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 4, pages 1-2.
+- 7.5.21510.pdf (national postgraduate regulation), Madde 14, page 4.",True,,Incorrect,Incorrect,,The answer does not identify the non-thesis academic supervisor or appointment deadline.
+Q13,What must a student complete to receive an Istanbul Atlas University non-thesis master's diploma?,True,İstanbul Atlas Üniversitesi'nde tezsiz yüksek lisans diploması almak için bir öğrencinin neleri tamamlaması gerekir?,"[""The student must successfully complete the credit-bearing courses and the term project."", ""The graduation date is the date the Institute Executive Board approves graduation.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 15"", ""pages"": ""4–5""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3999}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2752}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.2672}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2414}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 15"", ""pages"": ""4-5"", ""score"": 0.2127}]","Answer:
+
+At Istanbul Atlas University, a student must successfully complete both of the following to receive a non-thesis master's (tezsiz yüksek lisans) diploma:
+
+1. **Their credited courses** (kredili dersler), and
+2. **Their term project** (dönem projesi).
+
+A student who successfully completes both receives the non-thesis master's diploma. The graduation date is the date on which the Institute Board (enstitü yönetim kurulu) approves the graduation. The diploma shows the name of the program in the student's department (anabilim dalı), as approved by YÖK (the Council of Higher Education).
+
+**Notes**
+- The provision on the graduation date was added by an amendment (Değişik: RG-16/10/2025-33049), so it reflects the amended text of the university regulation.
+- The retrieved articles do not state the number of credits, the ECTS (AKTS) total, the minimum grades, or the required duration. I therefore cannot state those requirements from the retrieved text. They may appear in other articles of the regulation that were not retrieved.
+
+**National comparison**
+The national postgraduate education regulation (`7.5.21510.pdf`) has a similar rule in its Article 14. It also says a student who successfully completes the credited courses and the term project receives a non-thesis master's diploma. The Istanbul Atlas University regulation is the university-specific rule for this question. The national text I retrieved does not contain the Institute Board graduation-date provision found in the university regulation.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 15, pages 4-5.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 14, page 4 (for the comparison only).",True,,Correct,Correct,,Correctly identifies credited courses and the term project under Atlas Article 15.
+Q14,Can a student be enrolled in two postgraduate programmes at the same time at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde bir öğrenci aynı anda iki lisansüstü programa kayıtlı olabilir mi?,"[""No. A student cannot be registered in or attend more than one postgraduate programme at the same time.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 4"", ""pages"": ""1–2""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3806}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2539}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2396}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 40"", ""pages"": ""14-14"", ""score"": 0.2098}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1445}]","**Answer:**
+
+**General rule:** At Istanbul Atlas University, a student generally cannot be enrolled in, or attend, more than one postgraduate programme at the same time. The rule says that, except for non-thesis master's programmes (*tezsiz yüksek lisans*), a student cannot register for or continue more than one postgraduate programme simultaneously (Article 40).
+
+**Exception:** Non-thesis master's programmes are excluded from this ban. The retrieved text does not make clear how far the exception goes. ""Tezsiz yüksek lisans programları hariç"" could be read in more than one way:
+- a student may be in a non-thesis master's programme and another postgraduate programme at the same time;
+- a student may be in more than one non-thesis master's programme at the same time; or
+- both of the above.
+
+The article does not say which reading is correct. It also sets no conditions, such as approval from the Institute Board or Senate, and no limit on the number of programmes. I therefore cannot say precisely which combinations are allowed. The exact scope needs to be confirmed against the official text of the regulation or with the university's Graduate Education Institute.
+
+**Scope:** This rule comes from the Istanbul Atlas University postgraduate regulation, which covers the master's and doctoral programmes run by the university's Graduate Education Institute (Article 1). It is a university-specific rule. The retrieved articles do not show whether the national regulation or Law No. 2547 contains a similar or different rule, so I cannot make any statement about other universities or about how the national texts relate to this one.
+
+**Sources:**
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 40, page 14.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1 (scope of the regulation).",False,,Correct,Correct,,"Correctly identifies the restriction and exception under Atlas Article 40, but Article 40 was missing from retrieved sources."
+Q15,How many working days does a student have to appeal a postgraduate course grade at Istanbul Atlas University?,True,"İstanbul Atlas Üniversitesi'nde bir öğrenci, lisansüstü bir dersin notuna itiraz etmek için kaç iş günü süreye sahiptir?","[""The student must submit an official appeal to the Institute within five working days after the grade is announced."", ""A three-member commission reviews the appeal within five working days.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 34"", ""pages"": ""13""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3226}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2152}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2031}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 34"", ""pages"": ""13-13"", ""score"": 0.1522}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1224}]","Answer:
+
+Under the Istanbul Atlas University postgraduate regulation, a student has **five working days** (beş iş günü) to appeal a course grade. This is a university-specific rule. It is not shown to apply to every Turkish university.
+
+Details from Article 34:
+
+- **Deadline:** The appeal against the success grades used for evaluation (değerlendirmeye esas olan başarı notları) must be made within five working days after the grades are announced (ilânı takip eden beş iş günü içinde).
+- **Where to file:** The appeal is made officially to the Institute (Enstitü).
+- **Review:** The Institute Director sets up a three-member commission from the relevant faculty members. At least one member must be the faculty member who gave the exam. The commission reviews the appeals within five working days. It reports the result in writing, with reasons, to the Institute Directorate.
+- **Outcome:** If the review finds a change in the exam result, the result is changed by decision of the Institute Executive Board (Enstitü Yönetim Kurulu).
+
+Limits of the retrieved text: Article 34 refers to ""başarı notları"" (success grades) in general. The retrieved text does not describe the procedure for specific exam types or any other exceptions. It also does not say how the ""announcement"" date is determined. The other retrieved articles (Articles 1, 3, 42 and 44) cover scope, definitions, repeal and enforcement, and do not add any appeal deadline.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Normal Madde 34, page 13.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Normal Madde 1 (scope of the regulation), page 1.",True,,Correct,Correct,,Correctly states the five-working-day appeal period under Atlas Article 34.
+Q16,What are the admission routes and main requirements for the doctoral programme at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'ndeki doktora programına kabul yolları ve temel koşulları nelerdir?,"[""A thesis master's degree route generally requires an ALES score of at least 55 in the relevant score type, with the Senate setting the required score."", ""An alternative route exists for specified long-cycle bachelor's degrees and professional qualifications."", ""Applicants entering directly with a bachelor's degree need at least 3.00/4.00 undergraduate GPA and at least 80 ALES."", ""A foreign-language score of at least 55 is generally required, subject to the stated rules and possible higher programme thresholds.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 17"", ""pages"": ""5–6""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.375}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2451}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2335}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1459}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 16"", ""pages"": ""5-6"", ""score"": 0.0951}]","**Answer:**
+
+**1. What the Istanbul Atlas University regulation retrieved here shows**
+
+The retrieved articles of the Istanbul Atlas University postgraduate regulation do not set out the doctoral admission routes or requirements.
+- Article 1 says the regulation covers the master's and doctoral programmes run by the university's Institute of Graduate Education.
+- Article 3 only defines terms such as ALES, ALES-equivalent exams, the Institute, the Institute Board, the Senate and the doctoral qualification committee.
+- Articles 42 and 44 deal with the repeal of the earlier regulation and with who enforces the regulation (the Rector).
+
+The university's own article on doctoral admission was not retrieved. I therefore cannot state Atlas-specific application dates, ALES cut-off scores, weightings, interview or exam rules, or document requirements.
+
+**2. National framework (not an Atlas-specific rule)**
+
+The national postgraduate regulation (7.5.21510.pdf), Article 16, sets general rules for doctoral admission. These are national rules. I cannot confirm from the retrieved text how Istanbul Atlas University applies them. Under the national rule, the university Senate decides many of the details.
+
+*Admission routes by degree held:*
+- **Thesis-based master's degree:** The candidate needs an ALES score in the relevant score type. The score is set by Senate decision and may not be below 55.
+- **Doctorate, proficiency in art, or medical, dental, veterinary or pharmacy specialization graduates:** No ALES requirement applies. The Senate sets a score between 55 and 75 instead, which is announced in the programme conditions. It counts as the ALES score in the calculation.
+- **Medicine, dentistry, veterinary or pharmacy faculty graduates:** They need a degree of at least ten semesters (including preparatory classes) or a laboratory specialization authority. They also need an ALES score of at least 55, set by the Senate.
+- **Bachelor's degree directly:** The candidate needs a GPA of at least 3 out of 4 or an equivalent. The ALES score must be at least 80 in the relevant score type, as set by the Senate.
+- **Basic medical sciences:** Medical graduates need a medical degree and either a basic medical score from the Medical Specialty Entrance Exam (at least 50) or an ALES quantitative score (at least 55). Non-medical graduates need a master's degree (a bachelor's degree for dentistry and veterinary graduates) and an ALES quantitative score of at least 55.
+- **Priority fields (added by RG-6/3/2026-33188):** For priority-field doctoral programmes designated by YÖK, student selection follows the rules the article specifies. Turkish citizens are selected under the 2018 central exam regulation, and foreign nationals under YÖK's rules.
+
+*Other main requirements:*
+- **Weighting:** ALES counts for at least 50% of the evaluation, with the exact weight set by the Senate. An institution may admit students on ALES alone.
+- **Additional evaluation:** Admission may also consider a written scientific evaluation exam and/or an interview. For master's graduates, the master's GPA may also be considered. The details are set by a regulation issued by the relevant Senate.
+- **Foreign language:** The candidate needs at least 55 points on a YÖK-accepted central foreign language exam, or an equivalent score on an international exam accepted by ÖSYM. Senates may raise this minimum for specific programmes.
+- **Conservatory and fine arts programmes:** For programmes admitting students only by a special talent exam, no ALES score is required unless the Senate decides otherwise.
+
+**3. Conclusion**
+
+The retrieved Istanbul Atlas University provisions do not establish its doctoral admission routes or requirements. To answer that precisely, the university's doctoral admission article and the relevant Senate decisions or programme announcements are needed.
+
+**Sources:**
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 44, page 15.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 16, pages 5-6.",False,,Incorrect,Incorrect,,Gives national doctoral admission rules but does not establish Atlas-specific requirements.
+Q17,How long is the doctoral programme at Istanbul Atlas University for students admitted with a master's degree compared with students admitted with a bachelor's degree?,True,"İstanbul Atlas Üniversitesi'nde yüksek lisans derecesiyle kabul edilen öğrenciler için doktora programının süresi, lisans derecesiyle kabul edilen öğrencilere kıyasla ne kadardır?","[""For master's-degree entrants, the normal duration is eight semesters and the maximum is twelve."", ""For bachelor's-degree entrants, the normal duration is ten semesters and the maximum is fourteen."", ""Scientific preparation time is excluded.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 18"", ""pages"": ""6""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-2"", ""score"": 0.398}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.3639}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-3"", ""score"": 0.3632}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.2531}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1861}]","Answer:
+
+The retrieved articles do not establish how long the doctoral programme at Istanbul Atlas University lasts, either for students admitted with a master's degree or for those admitted with a bachelor's degree. A comparison is therefore not possible from this material.
+
+What the retrieved articles do cover:
+
+- **Master's programmes only.** Article 7 of the Istanbul Atlas University postgraduate regulation covers the thesis-based master's (tezli yüksek lisans) programme. It sets the duration at four semesters, excluding time spent in scientific preparation, and the programme must be completed in at most six semesters. Students may graduate earlier than four semesters if they complete all graduation requirements. Time spent in scientific preparation and foreign-language preparation programmes is not counted toward the programme durations in this regulation (paragraph 3). This is a university-specific rule and says nothing about doctoral study.
+- **National regulation (7.5.21510.pdf), Article 7.** This is also about the thesis-based master's programme (four semesters, maximum six). It is not about doctoral programmes, and it is not an Istanbul Atlas University rule.
+- **Scope.** Istanbul Atlas University Article 1 states that the regulation covers both master's and doctoral programmes at the university's Graduate Education Institute. This confirms that the regulation is the relevant document, but the doctoral duration article was not among the retrieved texts.
+- **Definitions and admission.** Article 3 contains only definitions (including the doctoral qualifying committee). Article 5 concerns admission to thesis-based master's programmes (ALES score requirements). Neither gives doctoral durations.
+
+Missing information: the doctoral programme duration article(s) of the Istanbul Atlas University regulation, which would state the normal and maximum periods for students admitted with a master's degree and for those admitted with a bachelor's degree. The relevant provisions of National Law No. 2547 or the national postgraduate regulation on doctoral duration were also not retrieved. I do not want to guess these figures, so the doctoral article(s) need to be retrieved or checked in the official document.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 7, pages 2-3 (master's programme duration only).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1 (scope: master's and doctoral programmes).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1 (definitions).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2 (master's admission).
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 7, page 2 (master's programme duration only; national rule).",False,,Incorrect,Incorrect,,Discusses master's duration instead of doctoral duration.
+Q18,By when must a doctoral thesis supervisor be appointed at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde bir doktora tez danışmanının en geç ne zamana kadar atanması gerekir?,"[""The supervisor must be appointed no later than the end of the second semester."", ""The appointment is finalised by the Institute Executive Board.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 19"", ""pages"": ""6–7""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3608}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2337}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2209}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 18"", ""pages"": ""6-7"", ""score"": 0.1944}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 21"", ""pages"": ""7-7"", ""score"": 0.1555}]","Answer:
+
+The retrieved Istanbul Atlas University regulation articles do not state a specific deadline for appointing a doctoral thesis supervisor, so I cannot give the university's own deadline from the available text.
+
+**What the retrieved articles show**
+
+- **National postgraduate regulation (not university-specific):** Article 18 says that when a thesis supervisor is appointed within a student's program is set in the regulation adopted by the university senate. It then adds that the supervisor **must be appointed at the latest by the end of the second semester** (""en geç ikinci yarıyılın sonuna kadar atanması zorunludur""). The supervisor and thesis proposal become final by decision of the Institute Board (Enstitü Yönetim Kurulu).
+- **Istanbul Atlas University regulation:** The retrieved articles are Articles 1, 3, 21 and 42. None of them sets a time limit for appointing a doctoral supervisor.
+  - Article 21 only says that after a student passes the qualification exam, a thesis monitoring committee is formed within one month. That committee includes the thesis supervisor. This is a deadline for forming the committee, not for appointing the supervisor.
+  - Articles 1, 3 and 42 cover scope, definitions and repeal of the earlier regulation.
+
+**Conclusion**
+
+- The only deadline in the retrieved material is the national outer limit: the end of the second semester (7.5.21510.pdf, Article 18).
+- Istanbul Atlas University may set an earlier or more specific timing in its own regulation, as Article 18 allows. The retrieved text does not include that provision, so I cannot confirm it.
+- The retrieved text of Article 18 is also not limited to doctoral students; it refers to ""her öğrenci"" (each student). It does not say whether ""second semester"" is counted differently for doctoral programs.
+- To confirm the exact rule, check the Istanbul Atlas University regulation's article on thesis supervisor appointment, which was not retrieved here, or ask the Institute.
+
+Sources:
+
+- 7.5.21510.pdf, Normal Madde 18, pages 6-7.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Normal Madde 21, page 7.",False,,Partial,Correct,,Gives the national second-semester deadline but does not establish an Atlas-specific deadline.
+Q19,How often can a doctoral student take the qualification examination at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde bir doktora öğrencisi yeterlik sınavına ne sıklıkla girebilir?,"[""A student may take the qualification examination at most twice in one year."", ""Examinations are held twice a year, at the end of the fall and spring semesters.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 20"", ""pages"": ""7""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4117}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2631}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2487}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1595}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 19"", ""pages"": ""7-7"", ""score"": 0.146}]","Answer:
+
+The retrieved Istanbul Atlas University articles do not say how often a doctoral student may take the qualification examination (yeterlik sınavı). The retrieved university articles are Articles 1, 3, 42 and 44, and none of them sets a frequency or limit.
+- Article 3 only defines terms. It defines the ""Doktora yeterlik komitesi"" (doctoral qualification committee) as the committee that forms exam juries to prepare, administer and evaluate exams in different fields.
+- Article 1 covers the purpose and scope of the regulation.
+- Articles 42 and 44 cover repeal of the earlier regulation and who enforces the new one.
+
+The only provision retrieved on frequency is in the national postgraduate education regulation (7.5.21510.pdf), not in the Istanbul Atlas regulation. Article 19(1) of that regulation says that a student may take the qualification examination at most twice in one year (""Bir öğrenci bir yılda en fazla iki kez yeterlik sınavına girer""). Related rules in the same article:
+- Under Article 19(5), a student who fails a section or sections is re-examined in the next semester. If the student fails that exam too, the student's relationship with the doctoral program is terminated.
+- Under Article 19(2), the timing of the exam is set by the regulation adopted by the senate. A student admitted with a master's degree must take the exam by the end of the 5th semester at the latest. A student admitted with a bachelor's degree must take it by the end of the 7th semester at the latest.
+
+I cannot confirm from the retrieved text whether Istanbul Atlas University has its own, different or more detailed provision on this point. The retrieved Istanbul Atlas articles do not contain the university's article on the qualification exam. I therefore cannot present the national rule as the university's specific rule. To confirm the exact rule at Istanbul Atlas University, the university's own article on the doctoral qualification exam would need to be checked. It was not among the retrieved articles.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1 (definition of doctoral qualification committee only).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1 (purpose and scope only).
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 19, paragraphs (1), (2) and (5), page 7.",False,,Partial,Correct,,Gives the national two-attempts-per-year rule but does not establish the Atlas-specific rule.
+Q20,How many members are on the doctoral qualification committee and the examination jury at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde doktora yeterlik komitesi ve doktora sınav jürisi kaç üyeden oluşmaktadır?,"[""The doctoral qualification committee has five members."", ""The examination jury has five faculty members, including the supervisor, with at least two from outside the University.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 20"", ""pages"": ""7""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3957}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2723}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2314}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 20"", ""pages"": ""7-7"", ""score"": 0.1463}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 19"", ""pages"": ""7-7"", ""score"": 0.1412}]","Answer:
+
+At Istanbul Atlas University, both bodies are set by the university's postgraduate regulation, Article 20(3):
+
+- **Doctoral qualification committee (doktora yeterlik komitesi):** It has **five members**. The committee is proposed by the head of the academic department (anabilim dalı başkanlığı) and approved by the Institute Board of Directors (Enstitü Yönetim Kurulu). It organizes and conducts the qualification exams.
+- **Examination jury (sınav jürisi):** The committee sets up the juries to prepare, administer and evaluate exams in different fields. Each jury consists of **five faculty members (öğretim üyesi), including the advisor**. **At least two of them must be from outside the University.**
+
+Related points from the same article:
+- Exam sessions are open to an audience of faculty, graduate students and field experts.
+- In the written and oral stages, each jury member grades the student out of 100. The passing grade is 70 or above (Article 20(4)).
+
+Points to note:
+- The Istanbul Atlas University text does not say whether the advisor has a vote, and it gives no alternative jury size.
+- The national postgraduate regulation (7.5.21510.pdf, Article 19(3)) also has a five-member committee and a five-member jury including the advisor. It adds that the relevant board decides whether the advisor can vote, and that if the advisor cannot vote, the jury has six members. That provision is part of the national regulation. It does not appear in the Istanbul Atlas text, so I am not applying it to Istanbul Atlas University. Whether it affects the Istanbul Atlas jury would need confirmation from the official provisions.
+- Article 3(e) of the Istanbul Atlas regulation defines the doctoral qualification committee as the committee that forms exam juries to prepare, administer and evaluate exams in different fields. It does not state a number.
+- Article 20(2) was amended by RG-16/10/2025-33049. The retrieved text of Article 20(3) shows no amendment marking.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 20(3)–(4), page 7.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3(e), page 1.
+- 7.5.21510.pdf (national postgraduate regulation), Madde 19(3), page 7. Cited for comparison only.",True,,Correct,Correct,,Correctly identifies five members for the committee and jury under Atlas Article 20.
+Q21,How long after passing the doctoral qualification examination does a student have to defend the thesis proposal at Istanbul Atlas University?,True,"İstanbul Atlas Üniversitesi'nde bir öğrenci, doktora yeterlik sınavını geçtikten sonra ne kadar süre içinde tez önerisini savunmak zorundadır?","[""The student must orally defend the thesis proposal before the thesis monitoring committee within six months after passing the qualification examination."", ""A written report is distributed at least fifteen days before the oral defence.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 22"", ""pages"": ""7–8""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3288}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1974}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.1866}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 22"", ""pages"": ""7-8"", ""score"": 0.1723}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 19"", ""pages"": ""7-7"", ""score"": 0.1388}]","Answer:
+
+Under the Istanbul Atlas University postgraduate regulation, a doctoral student who successfully completes the doctoral qualification examination must orally defend the thesis proposal **within six months at the latest** (""en geç altı ay içinde""). The defense takes place before the thesis monitoring committee (tez izleme komitesi).
+
+Related conditions in the same article:
+
+- **Content of the proposal:** It must cover the aim, method and work plan of the planned research.
+- **Written report:** The student must distribute a written report on the proposal to the committee members at least 15 days before the oral defense.
+- **Failure to attend:** A student who does not attend the proposal defense within the six-month period, without a valid excuse, is considered unsuccessful and the thesis proposal is rejected. The regulation does not say what counts as a valid excuse or who decides on it, so the available text does not settle that point.
+- **Committee decision:** The committee decides by absolute majority to accept, correct or reject the proposal. A correction period of one month is given.
+- **If the proposal is rejected:** The student may choose a new advisor and/or thesis topic. A student who continues with the same advisor is taken to a repeat proposal defense within three months. A student who changes advisor and topic is taken to a repeat defense within six months. A student whose proposal is rejected in this second defense as well has their relationship with the University ended.
+
+This is a rule of Istanbul Atlas University's own regulation. The retrieved text of the national postgraduate education regulation (7.5.21510.pdf, Article 19) covers the qualification examination but does not contain a six-month deadline for the thesis proposal defense. This answer therefore rests only on the Istanbul Atlas University regulation, and I cannot say from these documents whether other universities use the same period.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 22, paragraphs (1), (2), (3) and (6), page 7-8.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 19, page 7. Cited only to show that the national text on the qualification examination does not set this deadline.",True,,Correct,Correct,,Correctly gives the six-month thesis proposal defence deadline under Atlas Article 22.
+Q22,How is a doctoral thesis defended at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde doktora tezi nasıl savunulur?,"[""The student writes the thesis according to Senate-approved rules and defends it orally before a jury."", ""The thesis undergoes the required review and plagiarism-report process before defence.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 23"", ""pages"": ""8–9""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.5105}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.3306}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.3126}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.2004}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 66"", ""pages"": ""74-74"", ""score"": 0.1208}]","Answer:
+
+The retrieved articles do not establish how a doctoral thesis is defended at Istanbul Atlas University, so I cannot answer this question from them.
+
+What the retrieved articles do cover:
+
+- **Scope of the regulation:** The Istanbul Atlas University postgraduate regulation governs the procedures and principles of the master's and doctoral programs run by the university's Graduate Education Institute (Madde 1).
+- **Definitions:** Madde 3 defines terms such as ""Doctoral qualification committee"" (Doktora yeterlik komitesi), ""Institute Board"" (Enstitü Kurulu), ""Institute Executive Board"" (Enstitü Yönetim Kurulu), ""Senate"" and ""Plagiarism"" (İntihal). These are only definitions. They do not say how a thesis defense works.
+- **Repeal and implementation:** Madde 42 repeals the earlier regulation published in the Official Gazette on 14/6/2021 (No. 31511). Madde 44 says the University Rector executes the regulation. Neither article concerns the thesis defense.
+- **National law:** The retrieved text of Law No. 2547 (Madde 66) only repeals conflicting laws. It says nothing about doctoral thesis defenses.
+
+Information missing from the retrieved text:
+
+- The articles on the doctoral thesis defense itself, such as the thesis jury (composition and appointment), the application and scheduling of the defense, how the defense is conducted, the evaluation criteria and the possible outcomes (acceptance, correction, rejection), and the submission of the thesis afterward.
+- Any rule on the Thesis Monitoring Committee or the thesis proposal that might relate to the defense.
+
+These provisions probably sit in the doctoral-program section of the Istanbul Atlas University regulation, but that section was not retrieved, and I will not guess its content. To answer, the doctoral thesis, jury and defense articles of `lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf` would need to be retrieved. Any answer should also state that the rules are specific to Istanbul Atlas University and are not automatically valid for all Turkish universities.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 1, page 1 (scope of the regulation only).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 3, page 1 (definitions only).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 42, page 15 (repeal of the earlier regulation only).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 44, page 15 (execution provision only).
+- 1.5.2547.pdf, Madde 66, page 74 (repeal provision only; not relevant to the thesis defense).",False,,Incorrect,Incorrect,,Refuses to answer because retrieval missed the relevant Atlas doctoral thesis defence provisions.
+Q23,What must a successful doctoral candidate submit to receive the diploma at Istanbul Atlas University?,True,"İstanbul Atlas Üniversitesi'nde başarılı olan bir doktora öğrencisi, diplomasını alabilmek için neleri teslim etmelidir?","[""At least three bound copies of the doctoral thesis must be submitted within one month of the thesis examination."", ""The thesis must meet the required format and the student must satisfy other graduation conditions.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 24"", ""pages"": ""9""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3939}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2532}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2394}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1535}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 29"", ""pages"": ""11-11"", ""score"": 0.0996}]","Answer:
+
+The retrieved articles do not establish what a successful doctoral candidate must submit to receive a diploma at Istanbul Atlas University, so I cannot answer this from the available text.
+
+What the retrieved articles contain:
+
+- **Istanbul Atlas University regulation (lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf):** The retrieved articles are only general provisions. Article 3 is a definitions article. Article 1 sets out the purpose and scope. Articles 42 and 44 cover the repeal of an earlier regulation and who enforces this one. None of them says what a doctoral graduate must submit, such as the number of thesis copies, deadlines, or electronic copies.
+- **National postgraduate regulation (7.5.21510.pdf), Article 29:** This article concerns the **""sanatta yeterlik""** (proficiency in art) program, not the doctoral program. It says a student who passes the thesis defense must submit at least three bound copies of the thesis to the institute within one month of the thesis exam date. The institute's board may extend this by up to one more month. It is a national rule, and nothing in the retrieved text shows it applies to Istanbul Atlas University doctoral candidates. I cannot treat it as the university's doctoral diploma rule.
+
+What is missing: the article of the Istanbul Atlas University regulation that governs doctoral thesis defense results and diploma requirements, and possibly the corresponding doctoral article of the national regulation (7.5.21510.pdf). Please retrieve those articles or confirm the relevant article numbers so I can answer accurately.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1 (definitions only, no diploma requirements).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1 (purpose and scope only).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15 (repeal of the earlier regulation).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 44, page 15 (enforcement).
+- 7.5.21510.pdf (national postgraduate regulation), Madde 29, page 11 (applies to proficiency in art, not the doctorate).",False,,Incorrect,Incorrect,,Refuses to answer because retrieval missed the relevant doctoral thesis submission and diploma provisions.
+Q24,What is the maximum duration of the scientific preparation programme at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde bilimsel hazırlık programının azami süresi nedir?,"[""Scientific preparation may last no more than two semesters."", ""The period is not included in the master's or doctoral programme duration.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 25"", ""pages"": ""9–10""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4342}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2658}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2658}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 25"", ""pages"": ""9-9"", ""score"": 0.2178}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1704}]","Answer:
+
+Under the Istanbul Atlas University postgraduate regulation, the maximum time in the scientific preparation programme (*bilimsel hazırlık programı*) is **two semesters** (*iki yarıyıl*). This is a university-specific rule. The retrieved text does not show that it applies to other Turkish universities.
+
+Details from Article 25(4):
+
+- Summer school (*yaz öğretimi*) is not counted in this period.
+- The period cannot be extended, except for semester leaves (*dönem izinleri*).
+- A student who has not succeeded by the end of the period is disconnected from the programme (*ilişiği kesilir*).
+- The time spent in this programme is not included in the duration of the master's or doctoral programme.
+
+Related conditions in Article 25:
+
+- The programme may be applied to master's or doctoral candidates who earned their previous degree in a different field from the programme they were admitted to. It may also be applied to those who earned it at a higher education institution other than the University (Article 25(1)).
+- To be considered successful and start the postgraduate programme, students must complete the courses with at least a C+ grade and at least a 2.00 overall grade point average (Article 25(3)).
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 25, page 9.",True,,Correct,Correct,,Correctly gives the two-semester scientific preparation limit under Atlas Article 25(4).
+Q25,How are postgraduate course grades initially recorded at Istanbul Atlas University?,True,İstanbul Atlas Üniversitesi'nde lisansüstü ders notları başlangıçta nasıl kaydedilir?,"[""The instructor assigns a raw grade between zero and one hundred after the required assessment."", ""The instructor determines the corresponding letter-grade range under the regulation.""]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Madde 30"", ""pages"": ""11–12""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4365}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2912}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2748}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1657}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 66"", ""pages"": ""74-74"", ""score"": 0.0999}]","Answer:
+
+The retrieved articles do not establish how postgraduate course grades are initially recorded at Istanbul Atlas University, so I cannot answer this from the available text.
+
+What the retrieved articles do cover:
+
+- Article 3 only defines terms used in the regulation, such as Enstitü, Enstitü Kurulu, Enstitü Yönetim Kurulu, Senato and AKTS. It has nothing on grade entry, grade recording or the grading process.
+- Article 1 states the regulation's purpose and scope. It applies to the master's and doctoral programs at the Istanbul Atlas University Graduate Education Institute.
+- Article 42 says that an earlier version of the regulation, published in Resmî Gazete No. 31511 on 14/6/2021, has been repealed.
+- Article 44 says the Rector executes the regulation.
+- The retrieved Article 66 of Law No. 2547 only concerns repealed laws. It does not address grade recording, and it is national legislation, not a university rule.
+
+Information that is missing: the provisions on examinations, assessment, grade notification or entry, and grade objections or corrections. These would specify who records the grades initially (for example, the course instructor), in what form, by what deadline, and in which system. None of these provisions were retrieved. I will not guess at the procedure or rely on general knowledge. To answer, the relevant articles of the Istanbul Atlas University regulation on exams and assessment would need to be retrieved and checked.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 3, page 1 (definitions only; no grade-recording content).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 1, page 1 (purpose and scope).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 42, page 15 (repeal of the earlier regulation).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 44, page 15 (execution by the Rector).
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 66, page 74 (repealed laws; not relevant to grade recording).",False,,Incorrect,Incorrect,,Refuses to answer because retrieval returned unrelated provisions instead of the grading rules.
+Q26,What are the basic national requirements for applying to a thesis master's programme under the national postgraduate regulation?,True,Ulusal lisansüstü eğitim yönetmeliği kapsamında tezli yüksek lisans programına başvurmak için temel ulusal şartlar nelerdir?,"[""Applicants need a bachelor's degree."", ""They need an ALES score of at least 55 in the relevant score type, with the Senate determining the required score."", ""The regulation specifies certain exemptions.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 5"", ""pages"": ""1–2""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.4199}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.2761}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.2206}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1381}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 36"", ""pages"": ""13-13"", ""score"": 0.1191}]","**Answer:**
+
+**The retrieved articles do not establish the basic national requirements for applying to a thesis master's programme.** The national postgraduate regulation (`7.5.21510.pdf`) is the relevant document, but its admission article for thesis master's programmes was not among the retrieved text. I cannot state those requirements without guessing.
+
+**What the national regulation says in the retrieved text**
+- Article 14(3) covers students in a non-thesis master's programme. They may move to a thesis master's programme if they meet the minimum conditions that the higher education institution has set for its thesis master's programme. Courses taken in the non-thesis programme may be counted toward the thesis programme by decision of the institute board.
+- This is about transfer from a non-thesis programme, not the general application requirements. It also leaves the actual minimum conditions to each institution, so it does not list them.
+- Article 36 only repeals the earlier 1996 regulation and says nothing about admission.
+
+**University-specific rules (not national)**
+The only provision found on thesis master's admission is Article 5 of the Istanbul Atlas University regulation. It applies only to that university and should not be treated as a rule for all Turkish universities. It says:
+- Applicants need a bachelor's degree and an ALES score of at least 55 in the relevant score type, as set by the Senate (Art. 5(1)).
+- The ALES requirement is waived for certain groups, such as applicants to conservatoire programmes and to fine arts programmes admitting students by special talent exam only, and for holders of doctorate, proficiency in art, or medical, dental, veterinary or pharmacy specialisation degrees applying to master's programmes (Art. 5(1)(a)–(b)).
+- Language requirements, entry scores and evaluation weights are set by the Institute Board and/or the Senate (Art. 5(2)–(4), (6)).
+
+Article 5(7)(a) is worded unclearly: it says the Senate sets a score ""lower than 55, not higher than 75"". This looks internally inconsistent, so the official text should be checked before relying on it.
+
+**What is missing:** the national regulation's article on thesis master's admission conditions (such as the ALES and language requirements). Please check that article in `7.5.21510.pdf`, or run a new search for it.
+
+**Sources:**
+- 7.5.21510.pdf, Madde 14, page 4.
+- 7.5.21510.pdf, Madde 36, page 13.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2. University-specific, not national.",True,,Incorrect,Incorrect,,Distinguishes national and university rules but fails to provide the national thesis master's admission requirements.
+Q27,What is the minimum structure of a national thesis master's programme under the postgraduate regulation?,True,"Lisansüstü eğitim ve öğretim yönetmeliği kapsamında, ulusal tezli yüksek lisans programının asgari yapısı nedir?","[""At least seven courses and 21 credits, plus a seminar and thesis."", ""The programme must total at least 120 ECTS, with at least 60 ECTS per academic year.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 6"", ""pages"": ""2""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 36"", ""pages"": ""13-13"", ""score"": 0.2955}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 41"", ""pages"": ""14-14"", ""score"": 0.2503}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.192}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.1814}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1522}]","Answer:
+
+The retrieved articles do not establish the minimum structure of a national thesis master's programme (tezli yüksek lisans). The national postgraduate regulation (7.5.21510.pdf) article that would normally set out the minimum credits, number of courses, seminar and thesis requirements was not retrieved, so I cannot state those requirements without guessing.
+
+What the retrieved articles do show:
+
+- **National regulation (7.5.21510.pdf), Article 14:** This concerns the non-thesis master's programme (tezsiz yüksek lisans). A student who successfully completes the credit courses and the term project receives a non-thesis master's diploma. Students in a non-thesis programme may move to a thesis master's programme if they meet the minimum conditions that the higher education institution has set for its thesis master's programme. In that case, courses taken in the non-thesis programme may be counted in place of courses in the thesis programme by decision of the institute board. This article refers to the ""minimum conditions"" for a thesis programme but does not state them.
+- **National regulation (7.5.21510.pdf), Article 36:** This only repeals the earlier Lisansüstü Eğitim ve Öğretim Yönetmeliği published in the Official Gazette of 1/7/1996 (No. 22683). It says nothing about programme structure.
+- **Istanbul Atlas University regulation (a university-specific rule, not a national one), Article 4:** Master's programmes at the university are run in two forms, with thesis and without thesis. It does not describe the minimum structure of the thesis programme. Article 41 says that where that regulation has no provision, the Lisansüstü Eğitim ve Öğretim Yönetmeliği published in the Official Gazette of 20/4/2016 (No. 29690) and YÖK decisions apply. This is a university-level rule and should not be treated as applying to all Turkish universities.
+- **Istanbul Atlas University regulation, Article 1:** This only states the purpose and scope of the university's regulation.
+
+Missing information: the national regulation's articles on the thesis master's programme (the general principles and the minimum course load, credit, seminar and thesis requirements) were not among the retrieved texts. To answer, those articles of 7.5.21510.pdf would need to be retrieved and checked. I have not supplied figures from general knowledge, to avoid giving unsupported legal information.
+
+Sources:
+
+- 7.5.21510.pdf, Madde 14, page 4.
+- 7.5.21510.pdf, Madde 36, page 13.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 4, pages 1-2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 41, page 14.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1.",False,,Incorrect,Incorrect,,Refuses to answer because retrieval missed the national thesis master's programme structure provisions.
+Q28,What is the normal and maximum duration of a thesis master's programme under the national postgraduate regulation?,True,Ulusal lisansüstü eğitim yönetmeliğine göre tezli yüksek lisans programının normal ve azami süresi nedir?,"[""The normal duration is four semesters."", ""The maximum completion period is six semesters, excluding scientific preparation.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 7"", ""pages"": ""2""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-3"", ""score"": 0.4448}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-2"", ""score"": 0.4273}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.2047}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.1845}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1675}]","Answer:
+
+Under the national postgraduate regulation (`7.5.21510.pdf`), a thesis master's programme (tezli yüksek lisans) has a **normal duration of four semesters (dört yarıyıl)** and a **maximum duration of six semesters (altı yarıyıl)**.
+
+Details from Article 7:
+
+- **How the period is counted:** The period starts from the semester in which the courses of the registered programme are given. It counts whether or not the student registers each semester. Time spent in scientific preparation (bilimsel hazırlık) is excluded.
+- **Consequence of not finishing:** A student's relationship with the higher education institution is terminated in two cases:
+  - The student has not successfully completed the credited courses and the seminar course in the curriculum by the end of four semesters, or has not met the success conditions or criteria set by the institution within that time.
+  - Within the maximum periods, the student fails the thesis work or does not attend the thesis defence.
+- **Early graduation:** The national regulation does not set the rules itself. It says that arrangements for students who can graduate before the normal duration are determined by a regulation adopted by the Senate.
+
+**Note on university-specific rules:** The Istanbul Atlas University postgraduate regulation (`lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf`, Article 7) has the same four-semester normal and six-semester maximum durations. It also says that time in scientific preparation and foreign language preparation programmes is not counted. It also explicitly allows students to graduate before four semesters if they complete all graduation requirements. These points come from the university's own regulation and should not be treated as part of the national regulation or as applying to every university.
+
+Sources:
+
+- 7.5.21510.pdf, Article 7 (Madde 7), page 2.
+- For comparison only (Istanbul Atlas University rule): lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Article 7 (Madde 7), pages 2-3.",True,,Correct,Correct,,Correctly gives four normal and six maximum semesters under national Article 7.
+Q29,By when must a thesis supervisor be appointed under the national postgraduate regulation?,True,Ulusal lisansüstü eğitim yönetmeliği uyarınca tez danışmanının en geç ne zamana kadar atanması gerekir?,"[""A thesis supervisor must be appointed no later than the end of the first semester.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 8"", ""pages"": ""2–3""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 18"", ""pages"": ""6-7"", ""score"": 0.2009}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 21"", ""pages"": ""7-7"", ""score"": 0.1695}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 36"", ""pages"": ""13-13"", ""score"": 0.1335}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1202}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 20"", ""pages"": ""7-7"", ""score"": 0.1185}]","Answer:
+
+Under the national postgraduate regulation (7.5.21510.pdf), a thesis supervisor must be appointed **at the latest by the end of the second semester** (""en saç ikinci yarıyılın sonuna kadar""). The regulation states that this appointment is mandatory (""atanması zorunludur"").
+
+Details from the same article:
+
+- The institute's department (anabilim/anasanat dalı) head's office proposes to the institute a thesis supervisor from the university's own staff for each student. It also proposes the thesis topic and title, which the supervisor and student determine together.
+- The supervisor and the thesis proposal become final by decision of the institute board (enstitü yönetim kurulu).
+- When the supervisor is appointed within the student's program is specified in the regulation adopted by the university senate. This is subject to the outer limit above: the appointment cannot be later than the end of the second semester.
+
+So the national rule sets a maximum deadline. A university's own regulation may set an earlier point within the program, but the retrieved text does not say what that point is for any particular university.
+
+Note on the retrieved articles: The Istanbul Atlas University regulation (Madde 21) and the national regulation's Madde 20 deal with the thesis monitoring committee, not the supervisor appointment deadline. They do not change this answer. I have not relied on the Istanbul Atlas University regulation for the national rule. Any university-specific deadline would need to be checked in that university's own regulation, which the retrieved text does not provide.
+
+Sources:
+
+- 7.5.21510.pdf, Madde 18 (paragraph 1), pages 6-7.",False,,Correct,Correct,,Correctly gives the national supervisor appointment deadline under Article 18.
+Q30,How is a thesis master's thesis defended under the national postgraduate regulation?,True,Ulusal l,"[""The student writes the thesis according to Senate rules and defends it orally before a jury."", ""The regulation includes plagiarism-report and correction procedures.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 9"", ""pages"": ""3""}]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 40"", ""pages"": ""97-97"", ""score"": 0.1419}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""4-4"", ""score"": 0.055}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 22"", ""pages"": ""7-8"", ""score"": 0.0343}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 45"", ""pages"": ""37-38"", ""score"": 0.0333}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 35"", ""pages"": ""93-95"", ""score"": 0.0161}]","Answer:
+
+The retrieved articles do not establish how a thesis master's thesis is defended under the national postgraduate regulation (`7.5.21510.pdf`). None of the retrieved text comes from that regulation, so I cannot describe its defense procedure, such as the jury, the timing of the defense, the voting rules or the possible outcomes.
+
+What the retrieved articles contain:
+
+- **National Higher Education Law No. 2547, Ek Madde 40:** Postgraduate theses are made available electronically by the Council of Higher Education (YÖK) National Thesis Center, unless the competent institutions and bodies issue a confidentiality decision. This concerns access to theses after completion. It says nothing about how a thesis is defended.
+- **Istanbul Atlas University postgraduate regulation, Madde 22:** This article covers the doctoral thesis proposal defense, the thesis monitoring committee and the conditions for entering the doctoral thesis defense exam. It applies only to doctoral students at Istanbul Atlas University. It is not the national regulation, it does not concern a master's thesis, and it cannot be treated as a rule for all Turkish universities.
+- **Law No. 2547, Madde 4 (aims of higher education), Madde 45 (admission and placement) and Ek Madde 35 (Higher Education Quality Council):** These are not relevant to thesis defense.
+
+What is missing: the articles of the national postgraduate regulation (`7.5.21510.pdf`) on the thesis defense exam for a master's degree with thesis. Please retrieve and check those articles, or consult the official text, to get a verified answer.
+
+Sources:
+
+- 1.5.2547.pdf, Ek Madde 40, page 97 (thesis access only; not about the defense).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 22, pages 7-8 (doctoral thesis proposal; not the national regulation and not about a master's thesis).",False,,Incorrect,Incorrect,,Refuses to answer because retrieval missed the national master's thesis defence provisions.
+Q31,What are the minimum course and credit requirements of a national non-thesis master's programme?,True,Ulusal tezsiz yüksek lisans programının asgari ders ve kredi gereklilikleri nelerdir?,"[""The programme requires at least ten courses and 30 credits."", ""It requires at least 60 ECTS and includes a term project.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 11"", ""pages"": ""4""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.2473}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 11"", ""pages"": ""4-4"", ""score"": 0.199}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 12"", ""pages"": ""4-4"", ""score"": 0.1936}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.1686}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-1"", ""score"": 0.1474}]","**Answer:**
+
+Under the national postgraduate education regulation (`7.5.21510.pdf`), a non-thesis master's programme (*tezsiz yüksek lisans*) has the following minimum requirements.
+
+**Minimum course and credit requirements (Madde 11(2))**
+- The programme must consist of at least **ten courses** plus a **term project course** (*dönem projesi dersi*).
+- The total must be **at least 30 credits and at least 60 ECTS (AKTS)**.
+- The term project course carries **no credit** and is graded only as pass or fail.
+- In the semester when the student takes the term project course, they must register for it and submit a written project and/or report at the end of the semester.
+
+**Related conditions**
+- At most **three** of the student's courses may be chosen from undergraduate courses, and only if the student did not take them during their undergraduate studies (Madde 11(3)).
+- A proficiency exam (*yeterlik sınavı*) may be held at the end of the programme, under rules set by the Senate (Madde 11(4)).
+- The non-thesis master's diploma is awarded to a student who successfully completes the credited courses and the term project (Madde 14(1)).
+
+**Note on university-specific rules:** Istanbul Atlas University's postgraduate regulation has a very similar provision (Madde 12(2)): at least 30 credits, 60 ECTS, ten courses and a term project. That is a university-specific rule and should not be treated as the national rule. The national requirements above come only from `7.5.21510.pdf`.
+
+**Sources:**
+
+- 7.5.21510.pdf, Madde 11, page 4 (course, credit and ECTS minimums; term project; undergraduate-course limit; proficiency exam).
+- 7.5.21510.pdf, Madde 14, page 4 (diploma awarded after completing the credited courses and the term project).
+- For comparison only (university-specific): lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 12, page 4.",True,,Correct,Correct,,"Correctly explains national non-thesis course, credit and ECTS requirements under Article 11, and diploma requirements under Article 14."
+Q32,What is the duration of a non-thesis master's programme under the national postgraduate regulation?,True,Ulusal lisansüstü yönetmeliğe göre tezsiz yüksek lisans programının süresi nedir?,"[""The programme lasts at least two and at most three semesters, excluding scientific preparation.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 12"", ""pages"": ""4""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-2"", ""score"": 0.4364}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-3"", ""score"": 0.4306}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.236}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 11"", ""pages"": ""4-4"", ""score"": 0.2312}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 12"", ""pages"": ""4-4"", ""score"": 0.1954}]","Answer:
+
+The retrieved articles do not state the duration of a non-thesis master's programme under the national postgraduate regulation (`7.5.21510.pdf`), so I cannot give a number of semesters or years from this evidence.
+
+What the retrieved text does and does not say:
+
+- **Article 7 covers only thesis programmes.** It says a thesis master's programme lasts four semesters, excluding scientific preparation, and must be completed in at most six semesters. It applies to the *tezli* (thesis) programme, so it should not be applied to the non-thesis programme.
+- **Article 11 covers the structure of the non-thesis programme, not its duration.**
+  - It requires at least ten courses plus a term project course, totalling no less than 30 credits and 60 ECTS.
+  - At most three courses may be taken from undergraduate courses, provided they were not taken during the undergraduate degree.
+  - A proficiency exam may be applied at the end of the programme under Senate rules.
+  - The text of Article 11 ends with the heading ""Süre"" (Duration). This appears to be the heading of the following article, but that article was not retrieved. The duration rule is probably there, but I cannot state its content.
+- **Article 14 covers the diploma and transfer, not duration.** A student who completes the credit courses and the term project receives a non-thesis master's diploma. Students may transfer to a thesis programme if they meet the minimum requirements set by the institution.
+
+Missing information: the article that follows Article 11 under the heading ""Süre"" in `7.5.21510.pdf`. It would need to be retrieved to answer the question.
+
+The Istanbul Atlas University regulation (`lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf`) is a university-specific document, not the national regulation. Its retrieved Article 12 on the non-thesis programme also ends with a ""Süre"" heading and gives no duration in the retrieved text. Its Article 7, like the national one, covers only the thesis programme.
+
+Sources:
+
+- `7.5.21510.pdf`, Madde 7, page 2 (thesis master's duration only).
+- `7.5.21510.pdf`, Madde 11, page 4 (non-thesis programme structure; ends with the ""Süre"" heading, but the duration text was not retrieved).
+- `7.5.21510.pdf`, Madde 14, page 4 (non-thesis diploma and transfer to the thesis programme).
+- `lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf` (Istanbul Atlas University only), Madde 12, page 4 (non-thesis programme structure; no duration in the retrieved text).",True,,Incorrect,Incorrect,,Refuses to answer although the national non-thesis duration provision exists in the dataset. Retrieval missed it.
+Q33,What are the main admission requirements for a doctoral programme under the national postgraduate regulation?,True,Ulusal lisansüstü eğitim yönetmeliği kapsamında bir doktora programına kabul için temel başvuru koşulları nelerdir?,"[""The regulation sets different entry routes for thesis master's graduates and certain long-cycle bachelor's graduates."", ""For direct bachelor's admission, the required undergraduate GPA is at least 3.00/4.00 and ALES is at least 80."", ""A foreign-language score is generally required, subject to the regulation's provisions and exceptions.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 16"", ""pages"": ""5–6""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 17"", ""pages"": ""5-6"", ""score"": 0.4142}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1455}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 36"", ""pages"": ""13-13"", ""score"": 0.1444}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.1271}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 16"", ""pages"": ""5-6"", ""score"": 0.1242}]","**Answer:**
+
+This answer is based on the national postgraduate regulation (`7.5.21510.pdf`), Article 16. The conditions below depend on the route by which a candidate applies. Many of the exact thresholds are set by each university's Senate.
+
+**1. Main entry routes (Article 16(1))**
+
+- **With a thesis-based master's degree (a):** The candidate needs a *tezli yüksek lisans* diploma and an ALES score in the programme's score type. The minimum is 55, and the Senate decides the actual required score.
+  - **Exemption:** Graduates of doctorate, proficiency in art, or medical, dental, veterinary or pharmacy specialization programmes do not need ALES. They may also apply in a different field from their earlier one.
+  - **Score used for these candidates:** The Senate sets a score that is announced in the programme conditions. That score is counted in the calculations as an ALES score. The wording of the range is unclear (see the ambiguity note below).
+- **With a long undergraduate degree or a laboratory specialization (b):** The candidate needs one of the following, plus an ALES score of at least 55 in the programme's score type (the Senate sets the actual score):
+  - an undergraduate diploma of at least ten semesters, or
+  - a specialization authority in a laboratory branch, earned under rules set by the Ministry of Health.
+- **With an undergraduate degree only (c):** The candidate needs both of the following:
+  - an undergraduate GPA of at least 3 out of 4 (or an equivalent score), and
+  - an ALES score of at least 80 in the programme's score type (the Senate sets the actual score).
+
+**2. Related rules**
+
+- Anyone who completed an undergraduate programme of ten semesters (excluding preparatory classes) is treated as holding a master's degree (Art. 16(2)).
+- In admission, the written scientific assessment exam and/or interview can be evaluated alongside the ALES score. For applicants with a master's degree, the master's GPA can also be evaluated. The remaining application conditions are set by the relevant Senate's regulation (Art. 16(1)).
+- The Senate decides how heavily ALES is weighted, but never below 50%. A university may admit students on ALES alone. The Senate may raise the equivalent scores announced by YÖK (Art. 16(3)).
+- **Foreign language:** Candidates must score at least 55 on a YÖK-accepted central foreign language exam, or an equivalent score on an international exam accepted by ÖSYM. This does not apply to a candidate's mother tongue. Senates may raise the minimum depending on the programme (Art. 16(5)).
+- **Conservatory and fine arts programmes:** Programmes that admit students only by a special-talent exam do not require ALES for admission to institute departments. A university Senate may still require it and set a minimum score (Art. 16(4)).
+- **Basic medical sciences doctorates (Art. 16(6)):**
+  - Medical faculty graduates need their undergraduate diploma. They also need either a basic medical score from the Medical Specialty Entrance Exam (TUS) of at least 50, or an ALES numerical score of at least 55.
+  - Non-medical graduates need a master's degree (or, for dentistry and veterinary graduates, their undergraduate degree). They also need an ALES numerical score of at least 55.
+  - Other documents, such as a reference letter or a motivation essay, are set by the relevant Senate's regulation.
+- **Priority areas (added by RG-6/3/2026-33188):** Selection for YÖK-designated priority-area doctoral programmes follows the quota and procedures set by YÖK (Art. 16(7)).
+
+**3. Ambiguities that need confirmation**
+
+- In Art. 16(1)(a)(1), the Senate score for exempt candidates is described as ""55'ten düşük 75'ten fazla olmamak üzere"" (literally, ""lower than 55, not more than 75""). This appears internally inconsistent with the 55 minimum used elsewhere in the article. The official provision should be confirmed.
+- In Art. 16(1)(b), the wording ""Tıp, diş hekimliği, veteriner, eczacılık fakülteleri ile hazırlık sınıfları en az on yarıyıl süreli lisans diplomasına…"" is unclear. It does not say explicitly whether these faculties and preparatory classes are excluded when counting the ten semesters. The official text should be confirmed.
+
+**4. National and university rules**
+
+The retrieved Istanbul Atlas University regulation (Article 17) has similar but not identical wording. For example, it treats the ALES score of exempt candidates as 55. That is a university-specific rule, so I have not combined it with the national rule.
+
+**Sources:**
+
+- 7.5.21510.pdf, Madde 16 (paragraphs 1–7), pages 5–6.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 17, pages 5–6. This was used only for the comparison note in section 4.",True,,Correct,Correct,,"Correctly explains national doctoral admission routes and requirements under Article 16, including ambiguities in the wording."
+Q34,How long does a doctoral programme last under the national postgraduate regulation for master's-degree entrants and bachelor's-degree entrants?,True,"Ulusal lisansüstü yönetmeliği uyarınca, yüksek lisans derecesiyle kabul edilen öğrenciler ile lisans derecesiyle kabul edilen öğrenciler için doktora programının süresi ne kadardır?","[""For master's-degree entrants, the normal duration is eight semesters and the maximum is twelve."", ""For bachelor's-degree entrants, the normal duration is ten semesters and the maximum is fourteen."", ""Scientific preparation is excluded.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 17"", ""pages"": ""6""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-2"", ""score"": 0.415}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""2-3"", ""score"": 0.3675}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.3655}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 16"", ""pages"": ""5-5"", ""score"": 0.168}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 24"", ""pages"": ""9-9"", ""score"": 0.1626}]","Answer:
+
+The retrieved articles do not state how long a doctoral programme lasts under the national postgraduate regulation (7.5.21510.pdf), either for master's-degree entrants or for bachelor's-degree entrants. The national article that sets doctoral durations was not among the retrieved texts, so I cannot give the number of semesters or years without guessing.
+
+What the retrieved articles do and do not cover:
+
+- **National regulation, Article 7** sets durations only for the thesis master's programme. It is four semesters, with a maximum of six. It does not mention doctoral programmes, so it cannot be applied to them.
+- **National regulation, Article 24** concerns the ""sanatta yeterlik"" (proficiency in art) programme, which it describes as a doctorate-equivalent programme. It sets only credit requirements, not a duration:
+  - Master's-with-thesis entrants: at least 240 ECTS, including at least seven courses and a total of 21 credits.
+  - Bachelor's entrants: at least 300 ECTS, including 14 courses and a total of 42 credits.
+  - Since it is a proficiency-in-art programme and not a standard doctoral programme, it should not be treated as the answer on doctoral duration.
+- **Istanbul Atlas University regulation, Article 16** is a university-specific rule and does not apply automatically to all Turkish universities. It describes the doctoral programme's credit structure but gives no duration. The structure is the same as in national Article 24:
+  - Master's-with-thesis entrants: at least 240 ECTS in total, with at least seven courses (21 credits), a seminar, a qualifying exam, a thesis proposal and the thesis.
+  - Bachelor's entrants: at least 300 ECTS in total, with 14 courses (at least 42 credits), a seminar, a qualifying exam, a thesis proposal and the thesis.
+
+What is missing is the article of the national regulation that sets the normal and maximum doctoral duration by entry degree. Please retrieve or check that article before relying on any figure.
+
+Sources:
+
+- 7.5.21510.pdf, Normal Madde 7, page 2 (master's duration only; no doctoral duration).
+- 7.5.21510.pdf, Normal Madde 24, page 9 (credit requirements for sanatta yeterlik; no duration).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Normal Madde 16, page 5 (credit structure only; university-specific).",False,,Incorrect,Incorrect,,Refuses to answer because retrieval missed the national doctoral duration provision.
+Q35,How often may a doctoral student take the qualification examination under the national postgraduate regulation?,True,Ulusal lisansüstü eğitim yönetmeliğine göre bir doktora öğrencisi yeterlik sınavına ne sıklıkla girebilir?,"[""The student may take the qualification examination at most twice in one year."", ""The examination is held twice a year.""]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Madde 19"", ""pages"": ""7""}]","[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 19"", ""pages"": ""7-7"", ""score"": 0.161}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1439}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 20"", ""pages"": ""7-7"", ""score"": 0.1141}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.1115}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-4"", ""score"": 0.0744}]","Answer:
+
+Under the national postgraduate regulation, a doctoral student may take the qualification examination (yeterlik sınavı) **at most twice in one year**. Article 19(1) states: ""Bir öğrenci bir yılda en fazla iki kez yeterlik sınavına girer.""
+
+Related points from the same article:
+
+- **Timing of the first attempt:** The Senate-approved regulation of each institution decides when the student takes the exam. However, a student admitted with a master's degree must take it by the end of the 5th semester at the latest. A student admitted with a bachelor's degree must take it by the end of the 7th semester at the latest (Article 19(2)).
+- **Failure and retake:** A student who fails is re-examined in the next semester, in the section(s) failed. If the student fails again, their relationship with the doctoral program is terminated (Article 19(5)).
+
+The ""twice a year"" limit is a cap on attempts within a year. The retake rule in paragraph (5) says a failed student is re-examined in the following semester. The retrieved text does not say anything more about how the two provisions interact. It also does not set the exact exam dates, which the institution's own regulations determine.
+
+**Note on the university regulation:** The Istanbul Atlas University postgraduate regulation, Article 20, repeats the same ""at most twice a year"" rule. It adds university-specific details, such as exams held twice a year at the end of the fall and spring terms, on dates set by the Institute Board. These are rules of that university only and should not be treated as applying to all Turkish universities. The question concerned the national regulation, so the answer above rests on 7.5.21510.pdf.
+
+Sources:
+
+- 7.5.21510.pdf, Madde 19 (paragraphs 1, 2 and 5), page 7.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 20 (paragraph 1 and 2), page 7. Cited only for the university-specific comparison.",True,,Correct,Correct,,Correctly states the maximum of two qualification examination attempts per year under national Article 19.
+Q36,What is the legal status and main role of the Council of Higher Education (YÖK)?,True,Yükseköğretim Kurulu'nun (YÖK) hukuki statüsü ve temel görevi nedir?,"[""YÖK is an autonomous organization with public legal personality."", ""It performs duties and exercises powers assigned by law in relation to higher education.""]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Madde 6"", ""pages"": ""5-7""}]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 6"", ""pages"": ""5-7"", ""score"": 0.7092}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 45"", ""pages"": ""37-38"", ""score"": 0.0672}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 11"", ""pages"": ""78-84"", ""score"": 0.0593}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 16"", ""pages"": ""5-6"", ""score"": 0.0553}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 8"", ""pages"": ""9-10"", ""score"": 0.0547}]","**Answer:**
+
+**Legal status**
+
+Under Article 6(a) of the Higher Education Law No. 2547, the Council of Higher Education (Yükseköğretim Kurulu, YÖK) is an organization that:
+- regulates all higher education and guides the activities of higher education institutions;
+- has autonomy and public legal personality (*kamu tüzel kişiliği*), within the duties and powers given to it by the Law.
+
+The Higher Education Audit Board (Yükseköğretim Denetleme Kurulu) and the units responsible for planning, research, development, evaluation, budget, investment and coordination are attached to YÖK (Article 6(a)).
+
+**Main role**
+
+Article 6(a) describes YÖK's main role as regulating higher education as a whole and directing the activities of higher education institutions. Other retrieved provisions show how this works in practice:
+- **Planning and oversight (Article 6(c)).** The General Assembly holds the powers of planning, regulating, managing and supervising the teaching of higher education institutions, preparing regulations, and reviewing and approving the budgets prepared by the universities and higher education umbrella organizations. It may delegate other powers to the Executive Board, but not these ones.
+- **Audit (Article 8).** The Audit Board supervises and audits universities, their affiliated units, academic staff and their activities on behalf of YÖK. It is attached to YÖK.
+- **Admission and placement (Article 45).** Admission to and placement in higher education institutions follow procedures and principles set by YÖK. These include the central exams, quotas, vertical transfer quotas, and the admission of foreign students.
+- **Foundation universities (Additional Article 11).** YÖK can impose measures and sanctions on foundation higher education institutions for violations of legislation. Examples are warnings, suspension of requests to open new programs, quota restrictions, and suspension or withdrawal of operating permission. It also takes measures to keep education running in affected institutions.
+
+**Organization (for context)**
+
+- YÖK has three organs: the General Assembly, the President, and the Executive Board (Article 6(c)).
+- It has 21 members in total. Seven are chosen by the President of the Republic, giving priority to professors with successful service as rectors or faculty members. Seven are senior state officials or retirees. Seven are professors elected by the Interuniversity Board and appointed by the President of the Republic (Article 6(b)).
+- The President of the Republic selects the YÖK President from among the members for a four-year term (Article 6(c)).
+
+**Limitation**
+
+The retrieved text of Article 6 ends with the heading ""Yükseköğretim Kurulunun görevleri:"" (the duties of YÖK), but the detailed list of duties was not included in the retrieved material. The documents provided therefore do not let me give a complete list of YÖK's formal duties. The points above come only from the retrieved articles. The two postgraduate regulations were not needed to answer this question.
+
+**Sources:**
+
+- 1.5.2547.pdf (Higher Education Law No. 2547), Madde 6 (a, b, c), pages 5-7.
+- 1.5.2547.pdf, Madde 8 (a), pages 9-10.
+- 1.5.2547.pdf, Madde 45, pages 37-38.
+- 1.5.2547.pdf, Ek Madde 11, pages 78-84.",True,,Correct,Correct,,Correct explanation of YOK legal status and main role; Article 6 citations support the answer.
+Q37,What are the main duties of the Council of Higher Education?,True,Yükseköğretim Kurulu'nun (YÖK) başlıca görevleri nelerdir?,"[""It prepares plans for the establishment and development of higher education institutions."", ""It performs coordination and oversight duties within its legal powers.""]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Madde 7"", ""pages"": ""7-9""}]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 7"", ""pages"": ""7-9"", ""score"": 0.5358}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 6"", ""pages"": ""5-7"", ""score"": 0.1324}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 9"", ""pages"": ""10-10"", ""score"": 0.1079}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 45"", ""pages"": ""37-38"", ""score"": 0.0759}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 11"", ""pages"": ""12-13"", ""score"": 0.069}]","**Answer:**
+
+This answer is based on National Higher Education Law No. 2547, which is national legislation. It is not a rule of any single university.
+
+**General nature of the Council (YÖK)**
+
+Article 6 describes the Council of Higher Education (Yükseköğretim Kurulu) as an autonomous body with public legal personality. It regulates all higher education and gives direction to the activities of higher education institutions, within the duties and powers the Law gives it. The Higher Education Supervisory Board (Yükseköğretim Denetleme Kurulu) and units for planning, research, development, evaluation, budget, investment and coordination are attached to it.
+
+**Main duties (Article 7)**
+
+Article 7 lists the Council's duties. In summary:
+
+1. **Planning and oversight of resources (a).** It prepares short- and long-term plans for establishing and developing higher education institutions, carrying out education and training, and training the academic staff the field needs, at home and abroad. It supervises and inspects whether the resources allocated to universities are used effectively under these plans.
+2. **Cooperation and coordination (b).** It ensures integrating, continuous, harmonious and developmental cooperation and coordination among higher education institutions.
+3. **Capacity and teaching measures (c).** It determines the limits of growth and takes measures such as summer, evening and dual (double-shift) teaching.
+4. **Structural decisions (d).** Within development plans and higher education planning, it:
+   - makes decisions on opening, merging or closing faculties, institutes and vocational schools within a university, and submits them to the Ministry of National Education;
+   - decides on opening, merging or closing departments, anabilim and anasanat dalları (main fields of study) and application and research centers, and on establishing conservatories, vocational schools, and support or preparatory schools or units;
+   - decides on suspending or restarting education when events would disrupt teaching;
+   - works on and decides about the specialization of higher education institutions (sub-item 4, added in 2017).
+
+   Sub-items (1) and (3) are repealed.
+5. **Academic standards (e).** It sets minimum course hours and durations of programs, the principles of horizontal and vertical transfers, and the principles for vocational school graduates to continue to a higher level. It does this after taking the views of the Interuniversity Board (Üniversitelerarası Kurul).
+6. **Academic staff positions (f).** It determines universities' professor, associate professor and doctor faculty member positions in a balanced ratio, taking into account the universities' needs, programs, facilities and student numbers.
+7. **Annual reports (g).** It reviews universities' annual activity reports, identifies those with outstanding success and those found inadequate, and takes necessary measures.
+8. **Student admission (h).** It reviews universities' proposed student quotas, determines their capacities, and sets the principles for selecting and admitting students.
+9. **Equal opportunity (ı).** It takes measures to ensure equality of opportunity in higher education institutions and in entry to them.
+10. **Fees (j).** It reviews and decides on the fees to be charged to students in each program, based on the institutions' proposals.
+11. **Budgets (k).** It reviews and approves the budgets prepared by higher education umbrella organizations and universities, then submits them to the Ministry of National Education.
+12. **Discipline (l).** It prosecutes and decides on rectors' disciplinary matters. It can also sever the ties with higher education institutions of staff who are inadequate in their legal duties or who act against the aims, principles and order of higher education, either on the rector's proposal or directly. The article text contains an omitted passage marked ""(…)"". A footnote states that the Constitutional Court annulled the phrase ""veya denenmek üzere başka bir yükseköğretim kurumuna atamak"" (or appoint to another higher education institution on a trial basis).
+13. **Committees (m).** It establishes national scientific committees and working groups in various fields of science and art.
+14. **Support for developing universities (n).** It can assign developed universities to contribute to newly established or developing universities in education and staff training, and sets the implementation rules.
+15. **Foundation universities (o).** It presents its views and proposals to the Ministry of National Education on opening higher education institutions founded by foundations. It also makes the necessary regulations for these institutions and supervises and inspects them.
+16. **Foreign diplomas (p).** It determines the equivalence of associate, undergraduate and graduate diplomas obtained from higher education institutions abroad.
+17. **Other duties (r).** It performs any other duties given to it by the Law.
+
+**Related provisions**
+
+- Article 6 provides that the General Assembly may delegate some of its powers to the Executive Board. The exceptions are the planning, organizing, managing and supervising of higher education institutions' instruction, the preparation of regulations, and the review and approval of budgets.
+- Article 45 also gives the Council a role in admission and placement. Entry and placement follow procedures it sets, and it determines the principles of the central exams, among other matters. This is separate from the list in Article 7.
+- The Supervisory Board (Article 9) and the Interuniversity Board (Article 11) have their own duties. They are not the Council's duties listed in Article 7.
+
+**Sources:**
+
+- 1.5.2547.pdf (Law No. 2547), Madde 7 (Yükseköğretim Kurulunun görevleri), pages 7-9.
+- 1.5.2547.pdf (Law No. 2547), Madde 6, pages 5-7.
+- 1.5.2547.pdf (Law No. 2547), Madde 45, pages 37-38.
+- 1.5.2547.pdf (Law No. 2547), Madde 9 (Yükseköğretim Denetleme Kurulu), page 10.
+-",True,,Correct,Correct,,Accurate summary of YOK duties under Article 7; citations support the main claims.
+Q38,How does Law No. 2547 define a university?,True,2547 sayılı Kanun üniversiteyi nasıl tanımlamaktadır?,"[""A university is an institution of higher education with scientific autonomy and public legal personality."", ""It conducts higher education, scientific research, publication and consultancy activities.""]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Madde 3"", ""pages"": ""1-4""}]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-4"", ""score"": 0.5}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 2"", ""pages"": ""1-1"", ""score"": 0.1455}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 2"", ""pages"": ""1-1"", ""score"": 0.1433}, {""document"": ""1.5.2547.pdf"", ""article"": ""Geçici Madde 35"", ""pages"": ""109-109"", ""score"": 0.1126}, {""document"": ""1.5.2547.pdf"", ""article"": ""Geçici Madde 36"", ""pages"": ""110-110"", ""score"": 0.087}]","Answer:
+
+Under National Higher Education Law No. 2547, Article 3(d), a university (*Üniversite*) is defined as a higher education institution that:
+
+- has scientific autonomy and public legal personality (*bilimsel özerkliğe ve kamu tüzelkişiliğine sahip*);
+- carries out high-level education and teaching, scientific research, publication and consultancy (*yüksek düzeyde eğitim-öğretim, bilimsel araştırma, yayın ve danışmanlık yapan*); and
+- is made up of faculties, institutes, higher schools and similar bodies and units (*fakülte, enstitü, yüksekokul ve benzeri kuruluş ve birimlerden oluşan*).
+
+Related context from the same article:
+
+- Article 3(c) lists universities first among the ""higher education institutions"" (*Yükseköğretim Kurumları*). These also include high technology institutes and the faculties, institutes, higher schools, conservatories, research and application centers, and vocational schools within or attached to them. Foundation-established vocational schools are included only if they are non-profit and not attached to a university or high technology institute.
+- Article 3(e), (f) and (g) define the units that make up a university: faculty (*Fakülte*), institute (*Enstitü*) and higher school (*Yüksekokul*).
+
+Note: The other retrieved articles (Article 2 of the Istanbul Atlas University postgraduate regulation, Article 2 of the national postgraduate regulation, and Geçici Madde 35 and 36 of Law No. 2547) do not define a university and do not affect this answer. The definition above comes only from the national law, Law No. 2547.
+
+Sources:
+
+- 1.5.2547.pdf, Madde 3(d) (Article ID: 1.5.2547_003), pages 1-4.
+- 1.5.2547.pdf, Madde 3(c), (e), (f), (g) (Article ID: 1.5.2547_003), pages 1-4 (supporting context).",True,,Correct,Correct,,"Accurate definition of university under Law No. 2547, Article 3(d)."
+Q39,What are the main purposes of higher education under Law No. 2547?,True,2547 sayılı Kanun kapsamında yükseköğretimin temel amaçları nelerdir?,"[""Higher education aims to educate students with scientific thinking and professional knowledge."", ""It contributes to social and economic development through research and knowledge production.""]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Madde 4"", ""pages"": ""4""}]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""4-4"", ""score"": 0.5198}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 2"", ""pages"": ""1-1"", ""score"": 0.1014}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 2"", ""pages"": ""1-1"", ""score"": 0.0999}, {""document"": ""1.5.2547.pdf"", ""article"": ""Geçici Madde 35"", ""pages"": ""109-109"", ""score"": 0.0785}, {""document"": ""1.5.2547.pdf"", ""article"": ""Geçici Madde 36"", ""pages"": ""110-110"", ""score"": 0.0606}]","Answer:
+
+Under National Higher Education Law No. 2547, Article 4 (""Yükseköğretimin amacı"") sets out the aims of higher education. It has three main purposes:
+
+1. **Raising citizens with particular qualities (Article 4(a)).** Higher education aims to train students as citizens who:
+   - are committed to Atatürk's reforms and principles and to Atatürk nationalism;
+   - carry the national, moral, human, spiritual and cultural values of the Turkish nation and feel the honor and happiness of being Turkish;
+   - put the public interest above personal interest and are full of love for family, country and nation;
+   - know their duties and responsibilities toward the Republic of Turkey and turn them into behavior;
+   - have free and scientific thinking power and a broad world view, and respect human rights;
+   - are balanced and healthy in body, mind, spirit, morality and emotion;
+   - have the knowledge, skills, behavior and general culture of a profession that fits their interests and abilities, meets the country's development needs, and also lets them earn a living and be happy.
+
+2. **Contributing to national development (Article 4(b)).** Higher education aims to increase the welfare and happiness of the Turkish State, which is an indivisible whole with its territory and nation. It does this by implementing programs that contribute to and speed up economic, social and cultural development, so that Türkiye becomes a constructive, creative and distinguished partner of contemporary civilization.
+
+3. **Scientific research and knowledge production by higher education institutions (Article 4(c)).** Higher education institutions aim to:
+   - carry out high-level scientific work and research;
+   - produce knowledge and technology and disseminate scientific data;
+   - support national progress and development;
+   - cooperate with domestic and foreign institutions in order to become a distinguished member of the scientific world and contribute to universal and contemporary development.
+
+Note: The retrieved text of Article 4 ends with the heading ""Ana ilkeler:"" (main principles). The principles themselves were not included in the retrieved text, so this answer covers only the purposes in Article 4(a)–(c). The other retrieved articles (the two postgraduate regulations' Article 2 and Geçici Madde 35 and 36) do not address the purposes of higher education. The two regulations only state that they are based on Law No. 2547.
+
+Sources:
+
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 4, page 4.",True,,Correct,Correct,,Accurately summarizes the three purposes in Article 4(a)-(c).
+Q40,How are candidates selected for postgraduate education under Law No. 2547?,True,No text response was returned.,"[""Candidates are selected through examinations conducted by higher education institutions."", ""Selection follows the procedures and principles determined by the Interuniversity Council.""]","[{""document"": ""1.5.2547.pdf"", ""article"": ""Madde 50"", ""pages"": ""42""}]","[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 36"", ""pages"": ""95-95"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 20"", ""pages"": ""86-86"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 21"", ""pages"": ""86-86"", ""score"": 0.0}, {""document"": ""1.5.2547.pdf"", ""article"": ""Ek Madde 22"", ""pages"": ""86-86"", ""score"": 0.0}]","Answer:
+
+The retrieved articles do not establish how candidates are selected for postgraduate education under Law No. 2547. None of them deals with postgraduate admission or candidate selection.
+
+What the retrieved articles contain:
+
+- **Istanbul Atlas University postgraduate regulation, Madde 44:** This only says the University Rector carries out (executes) the regulation. It also lists the Official Gazette dates of publication and amendment. It is a university-specific rule, not part of Law No. 2547, and it says nothing about candidate selection.
+- **Law No. 2547, Ek Madde 36:** This concerns the composition and purpose of the Higher Education Programs Advisory Board (Yükseköğretim Programları Danışma Kurulu). The Board gives opinions on employment-oriented policies and on planning new programs and quotas. It does not set out how postgraduate candidates are selected.
+- **Law No. 2547, Ek Madde 20, 21 and 22:** Ek Madde 20 concerns the naming of Bilkent University. Ek Madde 21 and Ek Madde 22 are repealed (mülga). None of them relates to postgraduate admission.
+
+Missing information: The retrieved text does not include the provisions of Law No. 2547 on graduate (lisansüstü) education admission requirements, such as the exam, the entry requirements, or the role of universities and institutes in selecting students. I cannot describe the selection process without guessing, so I will not. The relevant articles would need to be retrieved, either from Law No. 2547 itself or from the national postgraduate education regulation (`7.5.21510.pdf`). The Istanbul Atlas University regulation would also apply, but only to that university.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Normal Madde 44, page 15.
+- 1.5.2547.pdf (Law No. 2547), Ek Madde 36, page 95.
+- 1.5.2547.pdf (Law No. 2547), Ek Madde 20, page 86.
+- 1.5.2547.pdf (Law No. 2547), Ek Madde 21, page 86.
+- 1.5.2547.pdf (Law No. 2547), Ek Madde 22, page 86.",False,,Incorrect,Incorrect,,"Translation returned no text, causing failed retrieval and an incorrect refusal. Article 50(a) is relevant but was not retrieved."
+Q41,What is the exact Istanbul Atlas University tuition fee for the 2026–2027 thesis master's programme?,False,İstanbul Atlas Üniversitesi'nin 2026–2027 akademik yılı tezli yüksek lisans programı için kesin ücreti nedir?,"[""The regulation says postgraduate tuition fees and payment arrangements are determined annually by the Board of Trustees, but it does not give the exact 2026–2027 amount.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3537}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2362}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2073}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.1974}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.1673}]","Answer:
+
+The available documents do not state the Istanbul Atlas University tuition fee for the 2026–2027 thesis master's programme. I cannot give an exact amount.
+
+None of the retrieved articles mention tuition fees or any amount for any academic year. What they do cover:
+
+- The Istanbul Atlas University postgraduate regulation applies to the master's and doctoral programmes run by the university's Graduate Education Institute (Madde 1). It sets procedures and principles for those programmes, not fee amounts.
+- Madde 3 only defines terms such as Enstitü, Senato and Rektörlük.
+- Madde 4 says the university runs master's programmes in two forms, thesis (tezli) and non-thesis (tezsiz). It also covers transfer from non-thesis to thesis programmes, which is not a fee provision.
+- Madde 42 only repeals the earlier regulation published in the Official Gazette on 14/6/2021 (No. 31511).
+- Madde 14 of the national postgraduate regulation (7.5.21510.pdf) concerns the non-thesis master's diploma and transfer to the thesis programme. It does not mention fees either.
+
+What is missing is a document that sets the 2026–2027 tuition fee. That would typically be an official fee announcement or tariff from the university, such as one published by the Rectorate, the Graduate Education Institute or the university administration. It is not among the available regulation documents. I would be guessing if I gave a figure, so I recommend checking the university's official announcements or contacting the Graduate Education Institute or the registrar's office.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1 (scope of the regulation; no fee information).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1 (definitions; no fee information).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 4, pages 1-2 (thesis and non-thesis master's programmes; no fee information).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15 (repeal of the previous regulation; no fee information).
+- 7.5.21510.pdf (national postgraduate regulation), Madde 14, page 4 (non-thesis master's diploma and transfer; no fee information).",,False,,,Correct,Correct refusal: no tuition fee is provided in the regulations.
+Q42,What is the exact application deadline for the next Istanbul Atlas University master's intake?,False,İstanbul Atlas Üniversitesi'nin bir sonraki yüksek lisans dönemi için kesin başvuru son tarihi nedir?,"[""The supplied regulations do not specify the next intake's application deadline.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3804}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.3644}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2617}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2296}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.2023}]","Answer:
+
+The retrieved articles do not establish an exact application deadline for the next Istanbul Atlas University master's intake. None of them contains an application date, calendar or announcement period.
+
+What the retrieved Istanbul Atlas University regulation does say about master's admission:
+
+- **Scope.** The regulation governs the procedures and principles of postgraduate education (master's and doctoral programs) at the Istanbul Atlas University Graduate Education Institute. It does not set an application calendar.
+- **Admission requirements.** For thesis master's programs, candidates need a bachelor's degree and an ALES score of at least 55 in the relevant score type. The exact ALES score is set by the Senate. Exceptions apply to certain conservatory and fine arts programs and to certain doctorate and specialty graduates (Article 5(1)(a)-(b)).
+- **Language requirements.** For fully Turkish-language programs, the foreign language requirement is set by Institute Board decision and Senate approval (Article 5(2)). For English-language programs, the language score is set the same way (Article 5(3)).
+- **Admission scores and ratios.** The entrance score and evaluation ratios for thesis master's programs are determined by the Senate (Article 5(4)). For non-thesis programs, if an ALES score is requested, the minimum score is set by the Senate (Article 5(5)). Other matters on admission to postgraduate education are also left to the Senate (Article 5(6)).
+- **Announcement of conditions.** For candidates covered by Article 5(1)(b), the score set by the Senate is announced in the relevant program's conditions (Article 5(7)(a)). This concerns the announcement of a score, not an application deadline.
+
+The documents do not give the following information:
+
+- The application start and end dates for the next intake.
+- Whether an intake is planned for a given term, or which programs are open.
+- The current admission announcement, which is where such dates would normally be published.
+
+For the exact deadline, please check the official announcement of the Istanbul Atlas University Graduate Education Institute or its admissions office. I cannot give a date from the available documents without guessing.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.",,True,,,Correct,Correct refusal: no exact application deadline is provided.
+Q43,Which documents must every applicant submit for an Istanbul Atlas University thesis master's application?,False,İstanbul Atlas Üniversitesi tezli yüksek lisans başvurusu için her başvuru sahibinin hangi belgeleri sunması gerekmektedir?,"[""The supplied text does not provide a complete list of required documents for thesis master's applicants.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.387}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3523}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2424}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2127}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.1616}]","Answer:
+
+The retrieved articles do not list a set of documents that every applicant must submit for an Istanbul Atlas University thesis master's (tezli yüksek lisans) application. The documents provided therefore do not establish a complete, universal document checklist.
+
+What the retrieved text does say about admission to the thesis master's program (Istanbul Atlas University rules only, not a rule for all Turkish universities):
+
+- **Degree and ALES score:** Applicants must hold a bachelor's degree (lisans diploması). They must also have an ALES score of at least 55 in the relevant score type, with the exact ALES score to be determined by the Senate (Madde 5(1)).
+- **Exceptions to the ALES requirement:** ALES is not required in two cases (Madde 5(1)(a)–(b)):
+  - Admission to the Institute's main art and discipline departments from conservatory programs and from fine arts faculty programs that admit students only through a special talent exam.
+  - Applications to master's programs by graduates of doctorate, proficiency in art, or medical, dental, veterinary or pharmacy specialization programs.
+- **Foreign language:** For programs taught entirely in Turkish, any language requirement and score are set by Institute Board decision and Senate approval. For programs taught in English, the language score is also set by Institute Board decision and Senate approval (Madde 5(2)–(3)).
+- **Entry score and evaluation weights:** The entrance score and evaluation ratios for thesis master's programs are set by the Senate (Madde 5(4)). The Senate also decides how ALES is weighted, which must be at least 50%, and other matters relating to graduate admission (Madde 5(6)).
+- **Graduates of doctorate/specialization programs:** For these candidates, the Senate sets a score between 55 and 75, announced in the program's conditions, and it is counted as the ALES score (Madde 5(7)).
+
+**What is missing:** Madde 5 refers to a diploma (and, where required, an ALES score and a language score), but it does not state which documents must be submitted with the application. This includes items such as a transcript, ID, photographs, a CV or reference letters. Madde 5(6) leaves ""other matters"" on admission to the Senate, and the Senate's decisions or the program announcements were not retrieved. To confirm the full list, consult the Senate's admission principles or the official application announcement for the specific program.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.",,False,,,Correct,Correct refusal: the regulations do not establish a complete application document checklist.
+Q44,What is the exact minimum English proficiency score for admission to each English-medium master's programme at Istanbul Atlas University?,False,İstanbul Atlas Üniversitesi'ndeki her bir İngilizce yüksek lisans programına kabul için gereken kesin asgari İngilizce yeterlik puanı nedir?,"[""The regulation says the language score is determined by Institute Board decision and Senate approval, but the exact programme-specific scores are not included.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.4109}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3748}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2545}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2233}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.1756}]","Answer:
+
+The retrieved articles do not give an exact minimum English proficiency score for any English-medium master's programme at Istanbul Atlas University. They also do not list the individual English-medium programmes.
+
+What the Istanbul Atlas University regulation does say:
+
+- For programmes where the language of instruction is English, the required language score is not set in the regulation itself. It is ""determined by decision of the Institute Board (Enstitü Kurulu) and approval of the Senate (Senato)"" (Article 5(3)).
+- Article 5(2) similarly leaves the foreign-language requirement and score for fully Turkish-medium master's programmes to the Institute Board and Senate. That paragraph is not about English-medium programmes.
+- For thesis master's programmes, the ALES requirement is a score of at least 55 in the relevant score type, with certain exceptions. This is a separate requirement from the English language score. The Senate determines the exact ALES score (Article 5(1)).
+
+What is missing:
+
+- The Institute Board decisions and Senate approvals that set the English score (for example, the required score on a given test such as YDS, YÖKDİL or TOEFL, and its minimum value).
+- The list of English-medium master's programmes, and any programme-specific scores.
+- The retrieved national regulation excerpt (7.5.21510.pdf, Article 14) concerns non-thesis master's diplomas and transfer to thesis programmes. It says nothing about English proficiency scores.
+
+To find the exact scores, you would need the current Institute Board and Senate decisions or the admission announcements of Istanbul Atlas University's Graduate Education Institute. The available documents do not establish those numbers, so I cannot provide them.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, paragraphs (1)–(3), page 2.
+- 7.5.21510.pdf (national postgraduate education regulation), Madde 14, page 4. Cited only to note that it does not address English proficiency scores.",,False,,,Correct,Correct refusal: exact English-language scores require additional university decisions.
+Q45,How many places are available in the 2026–2027 intake of the Artificial Intelligence master's programme at Istanbul Atlas University?,False,İstanbul Atlas Üniversitesi'nin Yapay Zekâ yüksek lisans programına 2026–2027 akademik yılı alımında kaç kontenjan bulunmaktadır?,"[""The supplied regulations do not provide the current programme-specific intake quota.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3629}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2454}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2153}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.174}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1542}]","Answer:
+
+The available documents do not say how many places (kontenjan) are available in the 2026–2027 intake of the Artificial Intelligence master's programme at Istanbul Atlas University. The retrieved articles contain no quota figure for that programme or that academic year.
+
+What the retrieved articles do show:
+
+- The Istanbul Atlas University regulation covers the procedures and principles for the master's and doctoral programmes run by the university's Graduate Education Institute. It is a university-specific regulation, not national legislation (Madde 1).
+- The regulation mentions quotas only in a limited context. A student in a non-thesis master's programme may move to the thesis master's programme of the same programme, if it is open. The student must meet the application requirements, and the transfer is made within a quota ""determined by the Institute Board's decision, on the proposal of the Institute Board"" (Madde 4(2)). This concerns transfers from non-thesis to thesis programmes. It is not the number of places for a new intake, and it does not name the Artificial Intelligence programme.
+- The retrieved text does not say who announces intake quotas for new admissions or where. The other retrieved articles contain only definitions, the repeal of the earlier regulation, and the execution clause.
+
+Missing information: the quota for the 2026–2027 Artificial Intelligence master's programme is not set in the regulation. It would normally appear in an official admission or announcement document, such as the university's graduate admission announcement or the Graduate Education Institute's announcement. That document is not among the provided sources, so I cannot give a number. Please check the official announcement from Istanbul Atlas University or its Graduate Education Institute.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1: scope and purpose of the regulation.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 4(2), pages 1–2: quota for transfer from non-thesis to thesis master's programmes.",,False,,,Correct,Correct refusal: no programme-specific intake quota is provided.
+Q46,Does Istanbul Atlas University offer a full scholarship for every international postgraduate student?,False,"İstanbul Atlas Üniversitesi, her uluslararası lisansüstü öğrenciye tam burs veriyor mu?","[""The supplied regulations do not specify scholarship availability or eligibility for international postgraduate students.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4725}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.3152}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2975}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1793}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 66"", ""pages"": ""74-74"", ""score"": 0.1081}]","Answer:
+
+The retrieved articles do not establish that Istanbul Atlas University offers a full scholarship to every international postgraduate student. I found no provision on scholarships, tuition waivers or fees for international students in the retrieved text.
+
+What the retrieved articles do cover:
+
+- The Istanbul Atlas University postgraduate regulation governs the procedures and principles of the master's and doctoral programs run by the University's Graduate Education Institute (Lisansüstü Eğitim Enstitüsü). Article 1 states this purpose and scope.
+- Article 3 only defines terms such as AKTS, ALES, Enstitü, Senato and Rektörlük. It sets no scholarship rule.
+- Article 42 says the earlier version of this regulation (published in Resmî Gazete No. 31511, dated 14/6/2021) was repealed. Article 44 says the Rector carries out the regulation. Neither mentions scholarships.
+- Article 66 of Law No. 2547 only repeals earlier university laws that conflict with it. It has nothing to do with scholarships for international students.
+
+Information still missing:
+
+- Any article on scholarships, tuition fees or fee waivers for international (foreign) students.
+- Any University decision or announcement, such as a scholarship regulation or tuition policy, that would show whether scholarships are offered and on what terms.
+
+The retrieved articles come only from the Istanbul Atlas University regulation and Law No. 2547. Because they are silent on the point, the available documents give no basis to say that a full scholarship is guaranteed to all international postgraduate students. They also do not show that no scholarships exist. Please check the University's official scholarship or tuition announcements, or contact its Graduate Education Institute or International Office.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 44, page 15.
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 66, page 74.",,False,,,Correct,Correct refusal: the documents do not establish a full scholarship guarantee for every international student.
+Q47,What is the monthly price of accommodation in Istanbul Atlas University's student dormitory?,False,İstanbul Atlas Üniversitesi öğrenci yurdunda konaklamanın aylık ücreti nedir?,"[""The supplied regulations do not give dormitory prices or accommodation details.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.5316}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.3289}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.3289}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.2109}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 66"", ""pages"": ""74-74"", ""score"": 0.1271}]","Answer:
+
+The available documents do not provide enough information to answer this question. None of the retrieved articles mentions student dormitories, accommodation, or fees, so the monthly price of accommodation in Istanbul Atlas University's student dormitory cannot be determined from them.
+
+What the retrieved articles cover:
+- The Istanbul Atlas University postgraduate regulation (*lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf*) deals with postgraduate (master's and doctoral) education procedures. Its Article 1 states that its purpose and scope are postgraduate education and teaching at the university's Graduate Education Institute. Article 3 contains definitions, Article 42 repeals the earlier regulation, and Article 44 says the Rector enforces the regulation.
+- The retrieved article of National Higher Education Law No. 2547 (Article 66) only lists laws that have been repealed. It says nothing about dormitory fees.
+
+What is missing: a dormitory fee schedule or price list, a university decision or announcement on dormitory fees, or a dormitory regulation from Istanbul Atlas University. This information is probably published by the university's dormitory or administrative offices, and you should confirm it with them directly. I cannot give a price without a supporting legal source.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1. This shows the regulation's scope is postgraduate education only.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1. This contains definitions only and nothing on dormitories.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15. This concerns the repeal of the earlier regulation.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 44, page 15. This concerns enforcement by the Rector.
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 66, page 74. This concerns repealed laws only.",,False,,,Correct,Correct refusal: no dormitory accommodation price is provided.
+Q48,Which exact visa and residence-permit documents must an international master's applicant submit to Türkiye?,False,Türkiye'ye başvuran uluslararası bir yüksek lisans adayının hangi vize ve ikamet izni belgelerini eksiksiz olarak sunması gerekir?,"[""The supplied regulations do not specify visa or residence-permit document requirements.""]",[],"[{""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.0927}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.0868}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 35"", ""pages"": ""13-13"", ""score"": 0.0788}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 11"", ""pages"": ""4-4"", ""score"": 0.0747}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 10"", ""pages"": ""3-4"", ""score"": 0.0712}]","Answer:
+
+The retrieved articles do not establish which visa or residence-permit documents an international master's applicant must submit to Türkiye. None of them lists visa or residence-permit requirements.
+
+What the retrieved articles do say about international applicants is limited:
+
+- **National regulation (7.5.21510.pdf), Article 35(2):** The procedures and principles for admitting foreign-national candidates to postgraduate programs are determined by the senates of the higher education institutions. This provision is procedural. It does not name any visa or residence-permit document. It only indicates that admission rules for foreign-national applicants are set at the institution level by each university's senate.
+- **Other retrieved articles:** The remaining articles concern other matters and do not address visas or residence permits. These are Article 14 and Article 10 of the national regulation (thesis-free master's diploma and transfer to the thesis-based program; thesis submission and the thesis-based master's diploma), and Articles 4 and 11 of the Istanbul Atlas University regulation (types of master's programs, transfer, and thesis submission and diploma).
+
+**What is missing:** The retrieved text contains no list of required documents for visas, student residence permits (öğrenci ikamet izni), or entry into Türkiye. Those matters would normally be governed by other legislation, such as immigration and foreigners' law, or by each university's own foreign-student admission directive. Neither is among the retrieved documents. I cannot state those requirements without a legal basis in the available sources.
+
+**Suggested next step:** Check the specific university's senate-approved foreign-student admission rules (the rules Article 35(2) refers to) and the official Turkish immigration authority's guidance. Neither is in the retrieved material, so the exact document list cannot be confirmed from these sources.
+
+Sources:
+
+- 7.5.21510.pdf, Madde 35, page 13.
+- 7.5.21510.pdf, Madde 14, page 4 (reviewed; does not address visas or residence permits).
+- 7.5.21510.pdf, Madde 10, pages 3-4 (reviewed; does not address visas or residence permits).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 4, pages 1-2 (reviewed; does not address visas or residence permits).
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 11, page 4 (reviewed; does not address visas or residence permits).",,False,,,Correct,Correct refusal: no exact visa or residence-permit document list is provided.
+Q49,What is the exact ALES score required for admission to the Istanbul Atlas University Computer Engineering thesis master's programme this year?,False,Bu yıl İstanbul Atlas Üniversitesi Bilgisayar Mühendisliği tezli yüksek lisans programına kabul için gereken kesin ALES puanı nedir?,"[""The regulation sets a general minimum of 55 and says the Senate determines the programme score, but the current programme-specific score is not supplied.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 5"", ""pages"": ""2-2"", ""score"": 0.4864}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.3703}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2338}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 4"", ""pages"": ""1-2"", ""score"": 0.223}, {""document"": ""7.5.21510.pdf"", ""article"": ""Normal Madde 14"", ""pages"": ""4-4"", ""score"": 0.204}]","Answer:
+
+The available documents do not give an exact ALES score for admission to the Istanbul Atlas University Computer Engineering thesis master's programme this year. They set only a minimum threshold and leave the programme-specific figure to the Senate.
+
+**What the Istanbul Atlas University regulation says (university-specific rule):**
+- To apply to a thesis master's programme, candidates must hold a bachelor's degree and have an ALES score determined by the Senate. The score must be in the relevant score type and must not be lower than 55. (Madde 5(1))
+- So 55 is the regulation's floor. The actual required score may be higher, and it is set by the Senate. The retrieved text does not state that figure.
+- The Senate also determines the entry grade and evaluation ratios for thesis master's programmes (Madde 5(4)). It decides how heavily the ALES score is weighted, which cannot be less than 50% (Madde 5(6)).
+- **Exceptions:** No ALES requirement applies to the following (Madde 5(1)(a)–(b)):
+  - Admission to conservatory programmes and to fine arts faculty programmes that admit students only by a special talent exam, for the Institute's relevant departments.
+  - Applications to master's programmes by graduates of doctorate, proficiency in art, or medical, dental, veterinary or pharmacy specialization programmes.
+- For the graduates in the second exception, the Senate sets a score of at least 55 and no more than 75. It is announced in the programme's conditions and is counted as the ALES score (Madde 5(7)).
+
+**What is missing:**
+- The Senate decision or the programme announcement that sets the ALES score for Computer Engineering for this year.
+- Any information on this year's admission cycle. The retrieved articles are general regulation text and contain no year-specific or programme-specific scores.
+- The retrieved text does not say which ALES score type (e.g. SAY, EA, SÖZ) applies to Computer Engineering. It refers only to ""the score type applied for"".
+
+The national postgraduate regulation (7.5.21510.pdf) retrieved here (Madde 14) concerns non-thesis master's diplomas and transfers. It does not provide an ALES score for this programme. To confirm the exact score, check the Istanbul Atlas University Graduate Education Institute's current admission announcement or the relevant Senate decision.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3 (definition of ALES), page 1.",,False,,,Correct,"Correct refusal: the general ALES minimum is stated, but the current programme-specific score is missing."
+Q50,What are the dates and times of the admission interviews for Istanbul Atlas University's next doctoral intake?,False,İstanbul Atlas Üniversitesi'nin bir sonraki doktora dönemi için kabul mülakatlarının tarihleri ve saatleri nelerdir?,"[""The supplied regulations do not give current interview dates or times.""]",[],"[{""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 3"", ""pages"": ""1-1"", ""score"": 0.4121}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 1"", ""pages"": ""1-1"", ""score"": 0.2693}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 42"", ""pages"": ""15-15"", ""score"": 0.2565}, {""document"": ""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""article"": ""Normal Madde 44"", ""pages"": ""15-15"", ""score"": 0.1791}, {""document"": ""1.5.2547.pdf"", ""article"": ""Normal Madde 66"", ""pages"": ""74-74"", ""score"": 0.1048}]","Answer:
+
+The available documents do not say when the admission interviews for Istanbul Atlas University's next doctoral intake will be held. The retrieved articles contain no interview dates or times.
+
+- The retrieved articles from the Istanbul Atlas University postgraduate regulation are Article 3 (definitions), Article 1 (purpose and scope), Article 42 (repeal of the earlier regulation) and Article 44 (the Rector's responsibility for implementation). None of them gives a calendar of interview dates or times.
+- The retrieved article from National Higher Education Law No. 2547 (Article 66) only lists laws that were repealed. It has no information on admission interviews.
+
+Regulations like this one set general rules and procedures. Specific dates and times are usually announced separately for each intake, for example in an admission announcement from the Institute (Lisansüstü Eğitim Enstitüsü). That kind of announcement is not among the retrieved documents, so I cannot confirm it from them.
+
+To find the dates and times, you would need the current admission announcement or the official notice from Istanbul Atlas University's Graduate Education Institute. Those sources would give the application period, the interview schedule and the admission requirements for the next doctoral intake.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 1, page 1. This covers the regulation's purpose and scope only.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 3, page 1. This contains definitions only.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 42, page 15. This covers the repeal of the earlier regulation only.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 44, page 15. This covers who implements the regulation only.
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 66, page 74. This covers repealed laws only.",,True,,,Correct,Correct refusal: no interview dates or times are provided.

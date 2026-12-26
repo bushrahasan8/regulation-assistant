@@ -1,0 +1,736 @@
+[
+  {
+    "id": "Q01",
+    "question": "What are the basic admission requirements for the thesis master's programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "Applicants need a bachelor's degree.",
+      "They need an ALES score in the relevant score type of at least 55; the Senate determines the applicable score."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 5",
+        "pages": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Which applicants are exempt from the ALES requirement when applying to the thesis master's programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "Certain conservatory and fine arts programmes admitting students only through a special talent exam are exempt.",
+      "Graduates of doctorate, proficiency in art, and specified medical or professional specialisation programmes are exempt."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 5",
+        "pages": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "Who determines the foreign-language requirements for Turkish-medium and English-medium master's programmes at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "For Turkish-medium programmes, the Institute Board decides whether a language requirement applies and the Senate approves it.",
+      "For English-medium programmes, the language score is determined by Institute Board decision and Senate approval."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 5",
+        "pages": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "What are the minimum course and credit requirements of the thesis master's programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "At least seven courses and 21 credits, plus a non-credit seminar and thesis.",
+      "At least 120 ECTS in total, with at least 60 ECTS per academic year."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 6",
+        "pages": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "How long does the thesis master's programme normally take, and what is its maximum completion period at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The normal duration is four semesters.",
+      "The programme must be completed within a maximum of six semesters, excluding scientific preparation."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 7",
+        "pages": "2–3"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "By when must a thesis supervisor be proposed for a thesis master's student at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The department proposes a supervisor no later than the end of the first semester.",
+      "The Institute Executive Board approves the appointment."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 8",
+        "pages": "3"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "By when must a thesis master's student submit their thesis topic to the institute at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student submits the thesis topic, determined with the supervisor, no later than the end of the second semester.",
+      "The proposal is finalised by the Institute Executive Board."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 9",
+        "pages": "3"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "How is a thesis master's thesis examined at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student writes the thesis according to Institute Board formatting rules and defends it orally before a jury.",
+      "The thesis is subject to a plagiarism software report before the defence process."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 10",
+        "pages": "3–4"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "What must a successful thesis master's student submit to receive the diploma at Istanbul Atlas University, and when?",
+    "answerable": true,
+    "expected_answer_points": [
+      "At least three bound copies and a CD containing the thesis must be submitted.",
+      "They must be submitted within one month of the thesis examination; the Institute Executive Board may extend the period by up to one additional month."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 11",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What are the minimum course, credit and ECTS requirements for the non-thesis master's programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "At least ten courses.",
+      "At least 30 credits and 60 ECTS.",
+      "The programme also includes a term project course."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 12",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "What is the completion period for the non-thesis master's programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The minimum duration is two semesters and the maximum is three semesters, excluding scientific preparation.",
+      "A student who fails or cannot complete the programme within that period is dismissed from the University."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 13",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "Who provides academic supervision in the non-thesis master's programme at Istanbul Atlas University, and by when?",
+    "answerable": true,
+    "expected_answer_points": [
+      "A faculty member or a doctoral-degree lecturer meeting Senate criteria is assigned.",
+      "The assignment is made no later than the end of the first semester."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 14",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "What must a student complete to receive an Istanbul Atlas University non-thesis master's diploma?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student must successfully complete the credit-bearing courses and the term project.",
+      "The graduation date is the date the Institute Executive Board approves graduation."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 15",
+        "pages": "4–5"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "Can a student be enrolled in two postgraduate programmes at the same time at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "No. A student cannot be registered in or attend more than one postgraduate programme at the same time."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 4",
+        "pages": "1–2"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "How many working days does a student have to appeal a postgraduate course grade at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student must submit an official appeal to the Institute within five working days after the grade is announced.",
+      "A three-member commission reviews the appeal within five working days."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 34",
+        "pages": "13"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "What are the admission routes and main requirements for the doctoral programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "A thesis master's degree route generally requires an ALES score of at least 55 in the relevant score type, with the Senate setting the required score.",
+      "An alternative route exists for specified long-cycle bachelor's degrees and professional qualifications.",
+      "Applicants entering directly with a bachelor's degree need at least 3.00/4.00 undergraduate GPA and at least 80 ALES.",
+      "A foreign-language score of at least 55 is generally required, subject to the stated rules and possible higher programme thresholds."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 17",
+        "pages": "5–6"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "How long is the doctoral programme at Istanbul Atlas University for students admitted with a master's degree compared with students admitted with a bachelor's degree?",
+    "answerable": true,
+    "expected_answer_points": [
+      "For master's-degree entrants, the normal duration is eight semesters and the maximum is twelve.",
+      "For bachelor's-degree entrants, the normal duration is ten semesters and the maximum is fourteen.",
+      "Scientific preparation time is excluded."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 18",
+        "pages": "6"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "By when must a doctoral thesis supervisor be appointed at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The supervisor must be appointed no later than the end of the second semester.",
+      "The appointment is finalised by the Institute Executive Board."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 19",
+        "pages": "6–7"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "How often can a doctoral student take the qualification examination at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "A student may take the qualification examination at most twice in one year.",
+      "Examinations are held twice a year, at the end of the fall and spring semesters."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 20",
+        "pages": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "How many members are on the doctoral qualification committee and the examination jury at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The doctoral qualification committee has five members.",
+      "The examination jury has five faculty members, including the supervisor, with at least two from outside the University."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 20",
+        "pages": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "How long after passing the doctoral qualification examination does a student have to defend the thesis proposal at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student must orally defend the thesis proposal before the thesis monitoring committee within six months after passing the qualification examination.",
+      "A written report is distributed at least fifteen days before the oral defence."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 22",
+        "pages": "7–8"
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "How is a doctoral thesis defended at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student writes the thesis according to Senate-approved rules and defends it orally before a jury.",
+      "The thesis undergoes the required review and plagiarism-report process before defence."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 23",
+        "pages": "8–9"
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "What must a successful doctoral candidate submit to receive the diploma at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "At least three bound copies of the doctoral thesis must be submitted within one month of the thesis examination.",
+      "The thesis must meet the required format and the student must satisfy other graduation conditions."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 24",
+        "pages": "9"
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "What is the maximum duration of the scientific preparation programme at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "Scientific preparation may last no more than two semesters.",
+      "The period is not included in the master's or doctoral programme duration."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 25",
+        "pages": "9–10"
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "question": "How are postgraduate course grades initially recorded at Istanbul Atlas University?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The instructor assigns a raw grade between zero and one hundred after the required assessment.",
+      "The instructor determines the corresponding letter-grade range under the regulation."
+    ],
+    "expected_sources": [
+      {
+        "document": "lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf",
+        "article": "Madde 30",
+        "pages": "11–12"
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "question": "What are the basic national requirements for applying to a thesis master's programme under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "Applicants need a bachelor's degree.",
+      "They need an ALES score of at least 55 in the relevant score type, with the Senate determining the required score.",
+      "The regulation specifies certain exemptions."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 5",
+        "pages": "1–2"
+      }
+    ]
+  },
+  {
+    "id": "Q27",
+    "question": "What is the minimum structure of a national thesis master's programme under the postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "At least seven courses and 21 credits, plus a seminar and thesis.",
+      "The programme must total at least 120 ECTS, with at least 60 ECTS per academic year."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 6",
+        "pages": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "question": "What is the normal and maximum duration of a thesis master's programme under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The normal duration is four semesters.",
+      "The maximum completion period is six semesters, excluding scientific preparation."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 7",
+        "pages": "2"
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "question": "By when must a thesis supervisor be appointed under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "A thesis supervisor must be appointed no later than the end of the first semester."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 8",
+        "pages": "2–3"
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "question": "How is a thesis master's thesis defended under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student writes the thesis according to Senate rules and defends it orally before a jury.",
+      "The regulation includes plagiarism-report and correction procedures."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 9",
+        "pages": "3"
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "question": "What are the minimum course and credit requirements of a national non-thesis master's programme?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The programme requires at least ten courses and 30 credits.",
+      "It requires at least 60 ECTS and includes a term project."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 11",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q32",
+    "question": "What is the duration of a non-thesis master's programme under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The programme lasts at least two and at most three semesters, excluding scientific preparation."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 12",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q33",
+    "question": "What are the main admission requirements for a doctoral programme under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The regulation sets different entry routes for thesis master's graduates and certain long-cycle bachelor's graduates.",
+      "For direct bachelor's admission, the required undergraduate GPA is at least 3.00/4.00 and ALES is at least 80.",
+      "A foreign-language score is generally required, subject to the regulation's provisions and exceptions."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 16",
+        "pages": "5–6"
+      }
+    ]
+  },
+  {
+    "id": "Q34",
+    "question": "How long does a doctoral programme last under the national postgraduate regulation for master's-degree entrants and bachelor's-degree entrants?",
+    "answerable": true,
+    "expected_answer_points": [
+      "For master's-degree entrants, the normal duration is eight semesters and the maximum is twelve.",
+      "For bachelor's-degree entrants, the normal duration is ten semesters and the maximum is fourteen.",
+      "Scientific preparation is excluded."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 17",
+        "pages": "6"
+      }
+    ]
+  },
+  {
+    "id": "Q35",
+    "question": "How often may a doctoral student take the qualification examination under the national postgraduate regulation?",
+    "answerable": true,
+    "expected_answer_points": [
+      "The student may take the qualification examination at most twice in one year.",
+      "The examination is held twice a year."
+    ],
+    "expected_sources": [
+      {
+        "document": "7.5.21510.pdf",
+        "article": "Madde 19",
+        "pages": "7"
+      }
+    ]
+  },
+  {
+    "id": "Q36",
+    "question": "What is the legal status and main role of the Council of Higher Education (YÖK)?",
+    "answerable": true,
+    "expected_answer_points": [
+      "YÖK is an autonomous organization with public legal personality.",
+      "It performs duties and exercises powers assigned by law in relation to higher education."
+    ],
+    "expected_sources": [
+      {
+        "document": "1.5.2547.pdf",
+        "article": "Madde 6",
+        "pages": "5-7"
+      }
+    ]
+  },
+  {
+    "id": "Q37",
+    "question": "What are the main duties of the Council of Higher Education?",
+    "answerable": true,
+    "expected_answer_points": [
+      "It prepares plans for the establishment and development of higher education institutions.",
+      "It performs coordination and oversight duties within its legal powers."
+    ],
+    "expected_sources": [
+      {
+        "document": "1.5.2547.pdf",
+        "article": "Madde 7",
+        "pages": "7-9"
+      }
+    ]
+  },
+  {
+    "id": "Q38",
+    "question": "How does Law No. 2547 define a university?",
+    "answerable": true,
+    "expected_answer_points": [
+      "A university is an institution of higher education with scientific autonomy and public legal personality.",
+      "It conducts higher education, scientific research, publication and consultancy activities."
+    ],
+    "expected_sources": [
+      {
+        "document": "1.5.2547.pdf",
+        "article": "Madde 3",
+        "pages": "1-4"
+      }
+    ]
+  },
+  {
+    "id": "Q39",
+    "question": "What are the main purposes of higher education under Law No. 2547?",
+    "answerable": true,
+    "expected_answer_points": [
+      "Higher education aims to educate students with scientific thinking and professional knowledge.",
+      "It contributes to social and economic development through research and knowledge production."
+    ],
+    "expected_sources": [
+      {
+        "document": "1.5.2547.pdf",
+        "article": "Madde 4",
+        "pages": "4"
+      }
+    ]
+  },
+  {
+    "id": "Q40",
+    "question": "How are candidates selected for postgraduate education under Law No. 2547?",
+    "answerable": true,
+    "expected_answer_points": [
+      "Candidates are selected through examinations conducted by higher education institutions.",
+      "Selection follows the procedures and principles determined by the Interuniversity Council."
+    ],
+    "expected_sources": [
+      {
+        "document": "1.5.2547.pdf",
+        "article": "Madde 50",
+        "pages": "42"
+      }
+    ]
+  },
+  {
+    "id": "Q41",
+    "question": "What is the exact Istanbul Atlas University tuition fee for the 2026–2027 thesis master's programme?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The regulation says postgraduate tuition fees and payment arrangements are determined annually by the Board of Trustees, but it does not give the exact 2026–2027 amount."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q42",
+    "question": "What is the exact application deadline for the next Istanbul Atlas University master's intake?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied regulations do not specify the next intake's application deadline."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q43",
+    "question": "Which documents must every applicant submit for an Istanbul Atlas University thesis master's application?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied text does not provide a complete list of required documents for thesis master's applicants."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q44",
+    "question": "What is the exact minimum English proficiency score for admission to each English-medium master's programme at Istanbul Atlas University?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The regulation says the language score is determined by Institute Board decision and Senate approval, but the exact programme-specific scores are not included."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q45",
+    "question": "How many places are available in the 2026–2027 intake of the Artificial Intelligence master's programme at Istanbul Atlas University?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied regulations do not provide the current programme-specific intake quota."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q46",
+    "question": "Does Istanbul Atlas University offer a full scholarship for every international postgraduate student?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied regulations do not specify scholarship availability or eligibility for international postgraduate students."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q47",
+    "question": "What is the monthly price of accommodation in Istanbul Atlas University's student dormitory?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied regulations do not give dormitory prices or accommodation details."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q48",
+    "question": "Which exact visa and residence-permit documents must an international master's applicant submit to Türkiye?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied regulations do not specify visa or residence-permit document requirements."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q49",
+    "question": "What is the exact ALES score required for admission to the Istanbul Atlas University Computer Engineering thesis master's programme this year?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The regulation sets a general minimum of 55 and says the Senate determines the programme score, but the current programme-specific score is not supplied."
+    ],
+    "expected_sources": []
+  },
+  {
+    "id": "Q50",
+    "question": "What are the dates and times of the admission interviews for Istanbul Atlas University's next doctoral intake?",
+    "answerable": false,
+    "expected_answer_points": [
+      "The supplied regulations do not give current interview dates or times."
+    ],
+    "expected_sources": []
+  }
+]
