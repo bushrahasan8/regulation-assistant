@@ -1,4 +1,7 @@
-anthropic
-python-dotenv
-scikit-learn
-numpy
+cat > requirements.txt <<'EOF'
+anthropic==2.25.0
+mcp==2.4.1
+python-dotenv==1.2.4
+scikit-learn==1.10.0
+numpy==2.5.5
+EOF
