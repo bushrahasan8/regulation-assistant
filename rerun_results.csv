@@ -30,7 +30,7 @@ This answer covers only the Istanbul Atlas University postgraduate regulation. T
 
 **Sources:**
 
-- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.",,,
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.",Correct,Correct,
 Q02,Which applicants are exempt from the ALES requirement when applying to the thesis master's programme at Istanbul Atlas University?,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans programına başvururken hangi adaylar ALES şartından muaftır?,True,0.4688,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 5"", 0.4688], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 3"", 0.4308], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.2691], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.2515], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 42"", 0.2361]]","**Answer:**
 
 This answer is based only on Istanbul Atlas University's postgraduate regulation, not on national legislation. The rule applies to Istanbul Atlas University and should not be assumed to apply to every Turkish university.
@@ -57,7 +57,7 @@ This answer is based only on Istanbul Atlas University's postgraduate regulation
 
 - lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(1)(a)–(b), page 2.
 - lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(7), page 2.
-- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(5), page 2.",,,
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(5), page 2.",Correct,Correct,
 Q40,How are candidates selected for postgraduate education under Law No. 2547?,2547 sayılı Kanun kapsamında lisansüstü eğitime adaylar nasıl seçilir?,True,0.5,"[[""1.5.2547.pdf"", ""Normal Madde 50"", 0.5], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 2"", 0.0951], [""7.5.21510.pdf"", ""Normal Madde 2"", 0.0937], [""1.5.2547.pdf"", ""Geçici Madde 35"", 0.0736], [""1.5.2547.pdf"", ""Geçici Madde 38"", 0.0633]]","Answer:
 
 Under National Higher Education Law No. 2547, candidates for postgraduate education are selected by an examination. The rules are in Article 50(a):
@@ -77,7 +77,7 @@ Limits of the retrieved material:
 
 Sources:
 
-- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 50 (a), (b), (d), page 42.",,,
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 50 (a), (b), (d), page 42.",Correct,Correct,
 Q08,How is a thesis master's thesis examined at Istanbul Atlas University?,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans tezi nasıl sınanır?,False,0.4401,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 3"", 0.4401], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.3028], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 42"", 0.2657], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.1881], [""7.5.21510.pdf"", ""Normal Madde 14"", 0.1874]]","Answer:
 
 The retrieved articles do not establish how a thesis master's (tezli yüksek lisans) thesis is examined at Istanbul Atlas University, so I cannot answer the question from them.
@@ -100,7 +100,7 @@ Sources:
 - lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 3, page 1.
 - lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 4, pages 1-2.
 - lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 42, page 15.
-- 7.5.21510.pdf (national postgraduate regulation), Madde 14, page 4 (not relevant to thesis examination; listed only because it was retrieved).",,,
+- 7.5.21510.pdf (national postgraduate regulation), Madde 14, page 4 (not relevant to thesis examination; listed only because it was retrieved).",Incorrect,Incorrect,
 Q30,How is a thesis master's thesis defended under the national postgraduate regulation?,Ulusal lisansüstü eğitim yönetmeliği kapsamında tezli yüksek lisans tezi nasıl savunulur?,False,0.212,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.212], [""7.5.21510.pdf"", ""Normal Madde 14"", 0.198], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.1758], [""7.5.21510.pdf"", ""Normal Madde 36"", 0.1517], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 11"", 0.1382]]","Answer:
 
 The retrieved articles do not establish how a thesis master's thesis is defended under the national postgraduate regulation (`7.5.21510.pdf`).
@@ -128,4 +128,4 @@ Sources:
 
 - `7.5.21510.pdf`, Madde 14, page 4 (non-thesis master's diploma and transfer; does not address the thesis defense).
 - `7.5.21510.pdf`, Madde 36, page 13 (repeal of the earlier regulation; does not address the thesis defense).
-- `lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf` (Istanbul Atlas University), Madde 11, page 4 (thesis submission and diploma after the thesis exam; university-specific, not national).",,,
+- `lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf` (Istanbul Atlas University), Madde 11, page 4 (thesis submission and diploma after the thesis exam; university-specific, not national).",Incorrect,Incorrect,

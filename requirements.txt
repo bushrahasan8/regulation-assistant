@@ -1,4 +1,3 @@
-requirements.txt <<'EOF'
 anthropic==2.25.0
 mcp==2.4.1
 python-dotenv==1.2.4

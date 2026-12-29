@@ -136,3 +136,6 @@ AI tools supported the development process and are also part of the implemented 
 Their contributions are disclosed separately to distinguish development assistance from runtime system functionality.
 
 The evaluation results are based on recorded application outputs and manual review.
+## 8. Claude app assistance (27-30 December 2026)
+
+Claude Sonnet 5.6 (Claude app) helped revise and simplify the report, prepare its LaTeX source, figures and tables, calculate confidence intervals and retrieval measures, check the report against the code, write `rerun_small.py` and the translation fix, and suggest grades for the five rerun answers. I reviewed this work.
