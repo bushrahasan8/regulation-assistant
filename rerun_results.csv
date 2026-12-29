@@ -1,0 +1,131 @@
+﻿id,question,turkish_query,expected_article_in_top5,top_score,retrieved_sources,generated_answer,answer_accuracy,citation_accuracy,reviewer_notes
+Q01,What are the basic admission requirements for the thesis master's programme at Istanbul Atlas University?,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans programına başvuru için temel kabul koşulları nelerdir?,True,0.4184,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 5"", 0.4184], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 3"", 0.3972], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.286], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.2733], [""7.5.21510.pdf"", ""Normal Madde 14"", 0.24]]","**Answer:**
+
+This answer covers only the Istanbul Atlas University postgraduate regulation. The retrieved articles do not show that these rules apply to other Turkish universities.
+
+**Basic requirements for the thesis master's programme (tezli yüksek lisans)**
+
+1. **Undergraduate degree and ALES score.** Applicants must hold a bachelor's degree (*lisans diploması*). They must also have an ALES score in the score type they apply under, which must be **not less than 55**. The Senate determines the ALES score required (Article 5(1)).
+
+2. **Exceptions to the ALES requirement.** No ALES score is required in two cases (Article 5(1)(a)–(b)):
+   - Admission to Institute main art branches and departments of conservatory programmes, and of fine arts faculty programmes that admit students only through a special talent exam.
+   - Applications to master's programmes by graduates of doctorate, proficiency in art, or medical, dental, veterinary or pharmacy specialization programmes.
+
+3. **Rules for the exempt group in item 2(b).** For these candidates (Article 5(7)):
+   - The Senate sets a score, which is announced in the programme's conditions.
+   - The candidates may apply in a field different from their earlier score type or field of specialization.
+   - The announced score is counted as the ALES score in calculations, regardless of score type.
+
+4. **Foreign language.** The requirement depends on the programme (Article 5(2)–(3)):
+   - **Fully Turkish-language master's programmes:** the principles on any foreign language requirement and score, which depend on the programme's characteristics, are set by Institute Board decision and Senate approval.
+   - **English-medium programmes:** the language score is set by Institute Board decision and Senate approval.
+
+5. **Entry grade and evaluation weights.** The Senate determines the entry grade and evaluation rates for thesis master's programmes (Article 5(4)). For candidates who have graduated or may graduate from a bachelor's programme, the Senate also sets the application principles and other admission matters. The ALES score must be weighted **at least 50%** in the evaluation (Article 5(6)).
+
+**Ambiguity to confirm**
+
+- Article 5(7)(a) says the Senate sets a score ""55'ten düşük 75'ten fazla olmamak üzere"". Read literally, this says ""lower than 55, not more than 75"", which looks inconsistent with the 55 minimum in Article 5(1). The official text should be checked to confirm the intended range.
+- The articles do not give the Senate's actual decisions, such as the exact ALES threshold announced for each programme, the exact language scores, or the entry-grade weights. Those must be checked in the Senate decisions or the programme's admission announcement.
+- The retrieved articles do not list other application documents or procedures, so I cannot state them.
+
+**Sources:**
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5, page 2.",,,
+Q02,Which applicants are exempt from the ALES requirement when applying to the thesis master's programme at Istanbul Atlas University?,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans programına başvururken hangi adaylar ALES şartından muaftır?,True,0.4688,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 5"", 0.4688], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 3"", 0.4308], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.2691], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.2515], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 42"", 0.2361]]","**Answer:**
+
+This answer is based only on Istanbul Atlas University's postgraduate regulation, not on national legislation. The rule applies to Istanbul Atlas University and should not be assumed to apply to every Turkish university.
+
+**General rule:** To apply to the thesis master's programme (*tezli yüksek lisans*), candidates need a bachelor's degree and an ALES score set by the Senate. The score must be at least 55 in the score type they apply with (Article 5(1)).
+
+**Exemptions:** Article 5(1) says ""ALES şartı aranmaz"" (the ALES requirement is not sought) in two cases:
+
+1. **Conservatory and fine arts applicants (Article 5(1)(a)):** This covers admission to the Institute's main art and science departments (*anasanat ve anabilim dalları*) from conservatory programmes, and from those fine arts faculty programmes that admit students only through a special talent exam (*özel yetenek sınavı*).
+2. **Holders of doctoral or specialist qualifications (Article 5(1)(b)):** This covers graduates of doctorate, proficiency in art (*sanatta yeterlik*), medical specialty, dental specialty, veterinary specialty or pharmacy specialty programmes who apply to master's programmes.
+
+**Extra rules for the second group:** Article 5(7) sets further rules for the candidates in Article 5(1)(b):
+- The Senate sets a score for them, regardless of the score type or specialty area of their earlier postgraduate programme. The score is announced in the programme's conditions.
+- They may apply in a field different from their earlier score type or doctoral/proficiency/specialty field.
+- The announced score is counted as the ALES score in the calculations, whatever the score type.
+
+**Ambiguities that need confirmation:**
+- Article 5(1)(b) says no ALES requirement is sought, yet Article 5(7) says a score is set and counted as the ALES score in the evaluation. The retrieved text does not say how these fit together. It appears the group is exempt from submitting an ALES result, but is evaluated using a Senate-set score. The official provision should be confirmed on this point.
+- Article 5(7)(a) literally reads ""55'ten düşük 75'ten fazla olmamak üzere"" (""lower than 55 and not more than 75""). This wording looks internally inconsistent. It probably means a score of at least 55 and at most 75, but I am not certain, and the official text should be checked.
+
+**Scope:** Article 5(5) deals with non-thesis master's programmes, where an ALES minimum is only applied if requested. That is separate from the thesis programme you asked about.
+
+**Sources:**
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(1)(a)–(b), page 2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(7), page 2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf (Istanbul Atlas University), Madde 5(5), page 2.",,,
+Q40,How are candidates selected for postgraduate education under Law No. 2547?,2547 sayılı Kanun kapsamında lisansüstü eğitime adaylar nasıl seçilir?,True,0.5,"[[""1.5.2547.pdf"", ""Normal Madde 50"", 0.5], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 2"", 0.0951], [""7.5.21510.pdf"", ""Normal Madde 2"", 0.0937], [""1.5.2547.pdf"", ""Geçici Madde 35"", 0.0736], [""1.5.2547.pdf"", ""Geçici Madde 38"", 0.0633]]","Answer:
+
+Under National Higher Education Law No. 2547, candidates for postgraduate education are selected by an examination. The rules are in Article 50(a):
+
+- **Who is covered:** People who have completed undergraduate (lisans) education and want to pursue a master's degree (yüksek lisans), a specialization in veterinary medicine, a doctorate, or a medical specialization at a higher education institution.
+- **How they are selected:** They are selected through an examination that the higher education institutions open ""usulüne göre"" (according to the proper procedure).
+- **Under what rules:** The selection follows principles (""esaslar"") set by the Inter-University Board (Üniversitelerarası Kurul).
+
+Related provisions in the same article:
+- Higher education institutions must do the necessary planning and take measures to meet the demand for postgraduate education (Article 50(b)).
+- Postgraduate students may benefit from scholarships that can be allocated to them. They may also be appointed to a research assistant position, each time for one year (Article 50(d)).
+
+Limits of the retrieved material:
+- The retrieved text of Article 50 gives only the general framework: an examination, opened by the institutions, under principles set by the Inter-University Board. It does not give detailed criteria such as minimum scores, required exams, quotas, or application documents. I cannot state these from the retrieved articles.
+- The other retrieved articles do not add to this answer. Article 2 of the Istanbul Atlas University regulation and Article 2 of the national postgraduate regulation (7.5.21510.pdf) only state their legal basis in Law No. 2547. Geçici Madde 35 and Geçici Madde 38 of Law No. 2547 concern other matters (professors' part-time status and re-application rights for students whose registrations were deleted).
+- The retrieved text of Article 50 contains footnote markers (47, 48) and notes that paragraph (c) was repealed. The retrieved excerpt does not show the footnotes, so I cannot say whether they record amendments to the text. The current official version should be checked if precise wording matters.
+
+Sources:
+
+- 1.5.2547.pdf (National Higher Education Law No. 2547), Madde 50 (a), (b), (d), page 42.",,,
+Q08,How is a thesis master's thesis examined at Istanbul Atlas University?,İstanbul Atlas Üniversitesi'nde tezli yüksek lisans tezi nasıl sınanır?,False,0.4401,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 3"", 0.4401], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.3028], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 42"", 0.2657], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.1881], [""7.5.21510.pdf"", ""Normal Madde 14"", 0.1874]]","Answer:
+
+The retrieved articles do not establish how a thesis master's (tezli yüksek lisans) thesis is examined at Istanbul Atlas University, so I cannot answer the question from them.
+
+What the retrieved articles do show:
+
+- The Istanbul Atlas University regulation applies to the master's and doctoral programs run by the university's Graduate Education Institute (Lisansüstü Eğitim Enstitüsü). It sets the procedures and principles for graduate education and teaching (Madde 1).
+- Master's programs at the university are offered in two forms, with thesis (tezli) and without thesis (tezsiz) (Madde 4(1)).
+- Madde 3 defines terms such as Enstitü, Enstitü Kurulu, Enstitü Yönetim Kurulu, Senato and İntihal (plagiarism). It contains no rules on thesis examination.
+- Madde 42 only says that the earlier version of the regulation (published in Resmî Gazete No. 31511, dated 14/6/2021) has been repealed.
+- Madde 14 of the national postgraduate regulation (`7.5.21510.pdf`) concerns the non-thesis master's diploma and transfer to a thesis program. It says nothing about thesis examination, and it is a national rule, not an Istanbul Atlas University rule.
+
+What is missing: the provisions on the thesis defense, such as the thesis examination jury, its composition and appointment, the thesis submission and defense procedure, the grading or decision on the thesis (success, correction or failure), and any time limits. These would normally be in the thesis-related articles of the Istanbul Atlas University regulation's master's section (the chapter beginning after Madde 3 on ""Yüksek Lisans Programları""). They were not retrieved. I will not fill the gap with general knowledge or with assumptions from other universities' rules, since that could misstate the university's actual requirements.
+
+To get a reliable answer, the articles of the university regulation on the master's thesis, thesis jury and thesis defense need to be retrieved and checked.
+
+Sources:
+
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 1, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 3, page 1.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 4, pages 1-2.
+- lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf, Madde 42, page 15.
+- 7.5.21510.pdf (national postgraduate regulation), Madde 14, page 4 (not relevant to thesis examination; listed only because it was retrieved).",,,
+Q30,How is a thesis master's thesis defended under the national postgraduate regulation?,Ulusal lisansüstü eğitim yönetmeliği kapsamında tezli yüksek lisans tezi nasıl savunulur?,False,0.212,"[[""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 4"", 0.212], [""7.5.21510.pdf"", ""Normal Madde 14"", 0.198], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 1"", 0.1758], [""7.5.21510.pdf"", ""Normal Madde 36"", 0.1517], [""lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf"", ""Normal Madde 11"", 0.1382]]","Answer:
+
+The retrieved articles do not establish how a thesis master's thesis is defended under the national postgraduate regulation (`7.5.21510.pdf`).
+
+**National regulation (`7.5.21510.pdf`)**
+- The only national articles retrieved are Article 14 and Article 36.
+- Article 14 covers the non-thesis master's diploma and the transfer from a non-thesis to a thesis master's program. It says nothing about the thesis defense.
+- Article 36 only says that the earlier Lisansüstü Eğitim ve Öğretim Yönetmeliği (Official Gazette dated 1/7/1996, No. 22683) was repealed.
+- The articles on the thesis defense, such as the jury, the exam procedure, the timing and the result, were not retrieved. I cannot describe the national defense procedure without inventing it.
+
+**Istanbul Atlas University regulation (`lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf`)**
+This is a university-specific rule. It must not be treated as applying to all Turkish universities or as the national rule. The retrieved text on the thesis exam is limited to what follows the exam, in Article 11:
+- A student who passes the thesis exam and meets the other graduation requirements, and whose thesis is found formally appropriate, receives the thesis master's diploma. The student must deliver at least three bound copies of the thesis and a CD to the Institute within one month of the exam date.
+- The Institute Board may extend this period by at most one more month, on request.
+- A student who does not meet these conditions cannot receive the diploma or use student rights, and the university relationship is ended if the maximum study period expires.
+- The graduation date is the date the copy signed by the thesis exam jury is delivered.
+- A copy of the thesis is sent electronically to YÖK within three months of delivery.
+
+These provisions do not describe how the defense itself is conducted at Istanbul Atlas University either, for example the jury composition, the announcement or the exam format.
+
+**What is missing**
+To answer your question, I would need the articles of `7.5.21510.pdf` on the thesis defense for the thesis master's program. These are likely in the section on the thesis master's program, such as the thesis, the jury and the thesis exam. They were not in the retrieved results. I would also need to confirm the official text before drawing any conclusion.
+
+Sources:
+
+- `7.5.21510.pdf`, Madde 14, page 4 (non-thesis master's diploma and transfer; does not address the thesis defense).
+- `7.5.21510.pdf`, Madde 36, page 13 (repeal of the earlier regulation; does not address the thesis defense).
+- `lisansustu-egitim-ogretim-ve-sinav-yonetmeligi.pdf` (Istanbul Atlas University), Madde 11, page 4 (thesis submission and diploma after the thesis exam; university-specific, not national).",,,

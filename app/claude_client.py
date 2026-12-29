@@ -46,7 +46,7 @@ def translate_question(question):
 
     response = client.messages.create(
         model=MODEL,
-        max_tokens=200,
+        max_tokens=1000,
         system="""
 You are a translation specialist for Turkish higher education regulations.
 
@@ -63,7 +63,12 @@ Return only the Turkish translation.
         ]
     )
 
-    return extract_text(response).strip()
+    if response.stop_reason == "max_tokens":
+        raise ValueError("Translation was cut off.")
+    text = extract_text(response).strip()
+    if not text or text == "No text response was returned.":
+        raise ValueError(f"No translation. stop_reason={response.stop_reason}")
+    return text
 
 
 # AGENT 3: Legal Answer Agent
